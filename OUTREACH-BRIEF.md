@@ -194,3 +194,11 @@ and log sends, load QZI-OUTREACH-SCRIPT.md in the same folder and follow it.
 - Gmail is the source of truth for dedup: many brands emailed in Oct/Nov are NOT in the CSVs.
   Check with to:(domain1 OR domain2 ...) in groups of about 12; a long bare-domain OR query
   matches everything and is useless.
+
+## Rule update 2026-11-28 (from Ali)
+- NEVER include the ad's script, storyline, shot idea or "Idea: ..." concept in any email
+  (cold or follow-up). Talk about the product and the films we've made, ask one question, stop.
+  Batches 17 and 18 used an "Idea: ..." line; do not repeat that.
+- Follow-ups: reply in-thread, HTML with labelled links (the connector wraps raw URLs in
+  google.com/url redirects), under 80 words, one easy question. See
+  QZI-outreach-followup19-reply-strategy-2026-11-28.md.
