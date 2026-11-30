@@ -202,3 +202,16 @@ and log sends, load QZI-OUTREACH-SCRIPT.md in the same folder and follow it.
 - Follow-ups: reply in-thread, HTML with labelled links (the connector wraps raw URLs in
   google.com/url redirects), under 80 words, one easy question. See
   QZI-outreach-followup19-reply-strategy-2026-11-28.md.
+
+## Rule update 2026-11-30 (from Ali): new pitch line
+Replace the "I'd like to make a first film for you, free..." / "I'd love to collaborate" closer with:
+"We would love a chance to show our creativity on your work."
+Keep: product-specific researched hook first, "your real <product> rebuilt in 3D so it's exact in
+every shot, set to original and trending music, very affordable", 3 labelled film links (one
+client film), one reply-with-a-name question, no script/concept, no price, no em dashes.
+Tone (Ali, 2026-11-30): make it feel personal. Write as one person to another: first person
+("I", "we"), warm and direct, address a named founder where one is known, refer to something
+specific the brand did, no corporate phrasing. Pitch shape:
+"I'm Ali, and with my small team at QZI Labs I make cinematic ads for independent brands. We
+would love a chance to show our creativity on your work: <your real product> rebuilt in 3D so it
+is exact in every shot, set to original and trending music, and very affordable."
