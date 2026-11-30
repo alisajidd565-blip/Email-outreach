@@ -215,3 +215,8 @@ specific the brand did, no corporate phrasing. Pitch shape:
 "I'm Ali, and with my small team at QZI Labs I make cinematic ads for independent brands. We
 would love a chance to show our creativity on your work: <your real product> rebuilt in 3D so it
 is exact in every shot, set to original and trending music, and very affordable."
+
+## Rule update 2026-11-30 (reply analysis): adopt the winning style
+See QZI-reply-analysis-2026-11-30.md. Summary: recent specific fact hook + first name + free first film
++ one-word-answer ask ("Shall I make it? A simple yes is enough."). One follow-up max. Never critique,
+never chase 3 times. Replaces the "reply with its name" question for cold emails.
