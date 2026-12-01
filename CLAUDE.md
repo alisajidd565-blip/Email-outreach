@@ -23,6 +23,15 @@
 - About 50 sends a day; check bounces before each batch.
 - Never commit scraped lead lists with emails or phone numbers; keep them in the scratchpad.
 
+## Newer rules from Ali (26-30 Nov 2026, full text in OUTREACH-BRIEF.md) — these win where they conflict
+- NEVER put a script, storyline, shot idea or film concept in any email (28 Nov). The "one film idea" format below
+  is retired; the IDEA half of the split is now the "winning style": a recent, specific, checkable fact about the
+  brand + first name where known + free first film + "Shall I make it? A simple yes is enough."
+- ONE follow-up max per brand, in-thread, under 80 words, HTML with labelled links, adding something new.
+- Say "original and trending music", never just "original music". Sign off "Warmly".
+- Pitch line (30 Nov): "I'm Ali, and with my small team at QZI Labs I make cinematic ads for independent brands.
+  We would love a chance to show our creativity on your work."
+
 ## Outreach split: 50% KISS (Ali, 13 Nov 2026) — always applies
 - Every outreach batch (first emails and follow-ups) is split 50/50:
   - Half "KISS" (keep it simple and straight): 1-2 short paragraphs, plain clean words, one direct offer of a single
@@ -39,7 +48,7 @@
   The ad is a free demo, so you can see our work before deciding on any future collaboration. It's completely free as our pitch, and you're welcome to post it. If our price card would help you decide, just ask.
   Ali Sajid / QZI Labs
 
-## Outreach email format (from 12 Nov 2026)
+## Outreach email format (from 12 Nov 2026) — RETIRED 28 Nov (no concepts in emails); kept for history
 Use the "one film idea" format for first emails and follow-ups: (1) "I had an idea for {product} and wanted to ask
 before I make anything." (2) one specific film idea in 2-3 sentences from their own story. (3) 15 seconds, original
 music, real product rebuilt in 3D. (4) one proof link (The Beast, Maison Yusif award).
