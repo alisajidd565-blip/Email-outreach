@@ -362,7 +362,7 @@ After 4 months, 3 to 4 monthly clients at $990 to $1,990 would mean roughly $3,0
 >
 > I'm Ali. With my small team at QZI Labs I make short ad films for independent fragrance brands from the bottle photos they already have: no shoot, nothing to ship. The footage is made with AI; we direct, edit and score every film by hand and keep the bottle exact.
 >
-> I'd like to make a 15-second film of {Product} for you, free, as a demo of our work. It's yours to keep and post.
+> I'd like to make you a free 15-second film of {Product} as a demo, yours to keep and post.
 >
 > {TEST ARM ONLY, one mood line: For {Product} I picture {smoke lifting past the gold cap in low evening light}.}
 >
@@ -375,7 +375,7 @@ After 4 months, 3 to 4 monthly clients at $990 to $1,990 would mean roughly $3,0
 > QZI Labs, {street address}, {city}, Pakistan
 > Not for you? Reply "no" and I won't write again.
 
-About 105 words in the body without the mood line. Plain text. One link, on your own domain. No attachments, images or tracking.
+About 115 words in the body without the mood line, about 135 with it. Keep it under 140; if the event line runs long, shorten the mood line first. Plain text. One link, on your own domain. No attachments, images or tracking.
 
 ### 8.2 Filled example (fictional brand, for illustration only)
 
@@ -387,7 +387,7 @@ About 105 words in the body without the mood line. Plain text. One link, on your
 >
 > I'm Ali. With my small team at QZI Labs I make short ad films for independent fragrance brands from the bottle photos they already have: no shoot, nothing to ship. The footage is made with AI; we direct, edit and score every film by hand and keep the bottle exact.
 >
-> I'd like to make a 15-second film of Low Tide for you, free, as a demo of our work. It's yours to keep and post.
+> I'd like to make you a free 15-second film of Low Tide as a demo, yours to keep and post.
 >
 > For Low Tide I picture a wave pulling back over dark pebbles and the bottle on wet stone as the light comes up.
 >
@@ -426,7 +426,7 @@ About 105 words in the body without the mood line. Plain text. One link, on your
 | Line 1 | "Congratulations on {event}." | Your data: a recent, checkable event is the strongest hook. It proves you looked, and it is about them |
 | Who | "I'm Ali. With my small team at QZI Labs I make short ad films ... no shoot, nothing to ship." | Who you are and the core benefit in buyer terms. "Small team" is true and signals capacity |
 | Method | "The footage is made with AI; we direct, edit and score every film by hand and keep the bottle exact." | Honest before they ask. Answers the two real fears (fake-looking, wrong bottle) |
-| Offer | "I'd like to make a 15-second film of {Product} for you, free, as a demo... yours to keep and post." | Your strongest reply driver. "Demo" frames it as a sample, not a free campaign. Avoids the "free + price card" confusion Sara pointed out |
+| Offer | "I'd like to make you a free 15-second film of {Product} as a demo, yours to keep and post." | Your strongest reply driver. "Demo" frames it as a sample, not a free campaign. Avoids the "free + price card" confusion Sara pointed out |
 | Mood line (test) | "For {Product} I picture ..." | Shows taste in one line. Your warmest reply came with one. Tested against no line |
 | Proof | "Our recent work, including The Beast for Maison Yusif (award): link" | A named client with a checkable award is your best credibility. One link only |
 | Ask | "Shall I make it? A simple yes is enough." | Interest question with a one-word answer. Your data and Gong's agree |
