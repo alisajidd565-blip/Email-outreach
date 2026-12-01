@@ -281,3 +281,42 @@ and log sends, load QZI-OUTREACH-SCRIPT.md in the same folder and follow it.
   `email` / `email_source` / `status` columns) and `QZI-prospect-list.csv`
   (older, bigger, no email column). Dated send logs live under
   `QZI-send-logs/`.
+
+## Rule update 2026-11-26 (from Ali)
+- Never write "original music". Say original AND trending music, e.g. "set to original or
+  trending music" / "with original and trending music".
+- New portfolio film: Reborn, for Maison Yusif (Drive file REBORN_MaisonYusif-1080x1920.mp4):
+  https://drive.google.com/file/d/1Q8uu4Lu6JueD2w3q3XGX0N7OXtr3Mdaa/view?usp=sharing
+  Use it in place of The Beast or Bad Influence in some emails (rotate).
+- Current cold template (Nov 2026): hook on their product, two film links, "used to cost a
+  studio and thousands, now very affordable", free first ad offer, "We can also share our price
+  card whenever you like.", signed Ali Sajid / QZI Labs / WhatsApp: +92 328 1870330.
+- Gmail is the source of truth for dedup: many brands emailed in Oct/Nov are NOT in the CSVs.
+  Check with to:(domain1 OR domain2 ...) in groups of about 12; a long bare-domain OR query
+  matches everything and is useless.
+
+## Rule update 2026-11-28 (from Ali)
+- NEVER include the ad's script, storyline, shot idea or "Idea: ..." concept in any email
+  (cold or follow-up). Talk about the product and the films we've made, ask one question, stop.
+  Batches 17 and 18 used an "Idea: ..." line; do not repeat that.
+- Follow-ups: reply in-thread, HTML with labelled links (the connector wraps raw URLs in
+  google.com/url redirects), under 80 words, one easy question. See
+  QZI-outreach-followup19-reply-strategy-2026-11-28.md.
+
+## Rule update 2026-11-30 (from Ali): new pitch line
+Replace the "I'd like to make a first film for you, free..." / "I'd love to collaborate" closer with:
+"We would love a chance to show our creativity on your work."
+Keep: product-specific researched hook first, "your real <product> rebuilt in 3D so it's exact in
+every shot, set to original and trending music, very affordable", 3 labelled film links (one
+client film), one reply-with-a-name question, no script/concept, no price, no em dashes.
+Tone (Ali, 2026-11-30): make it feel personal. Write as one person to another: first person
+("I", "we"), warm and direct, address a named founder where one is known, refer to something
+specific the brand did, no corporate phrasing. Pitch shape:
+"I'm Ali, and with my small team at QZI Labs I make cinematic ads for independent brands. We
+would love a chance to show our creativity on your work: <your real product> rebuilt in 3D so it
+is exact in every shot, set to original and trending music, and very affordable."
+
+## Rule update 2026-11-30 (reply analysis): adopt the winning style
+See QZI-reply-analysis-2026-11-30.md. Summary: recent specific fact hook + first name + free first film
++ one-word-answer ask ("Shall I make it? A simple yes is enough."). One follow-up max. Never critique,
+never chase 3 times. Replaces the "reply with its name" question for cold emails.
