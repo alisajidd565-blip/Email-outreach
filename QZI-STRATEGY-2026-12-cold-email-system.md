@@ -1,45 +1,51 @@
 # QZI Labs: Cold Email Acquisition System (Strategy Reset)
 
 **Prepared:** 1 Dec 2026
-**Built from:** every file in this repository (about 50 files: 7 strategy docs, 19 batch logs, 4 prospect databases with ~3,000 rows, Fiverr copy, DM and WhatsApp drafts) plus current external research (sources at the end).
+**Built from:** every file on `main` and on the three open branches of this repo (`claude/loving-faraday-gbb7wl`, `claude/practical-ride-10apvj`, `gemini-email-drafts`): 7 strategy docs, ~80 batch and send logs from 29 Aug to 1 Dec, 4 prospect databases, the reply analysis of 30 Nov, the price cards, the Scent of Africa proposal, CLAUDE.md, Fiverr copy, DM and WhatsApp drafts. Plus current external research (sources at the end).
 
-**How to read the labels**
+**Labels used**
 - **Confirmed** = written in your own files.
 - **Assumption** = my inference from the files. Check it.
 - **Unknown** = missing. Only you can fill it.
 
-**What I could NOT see:** your Gmail inboxes and Sent folders, Instagram DMs, any replies after 6 Oct 2026, the videos on Google Drive (only the Fiverr demo files are in the repo), payment records. All reply counts below come from your own notes, not from the mailbox. Before acting on section 2, pull real numbers from Gmail (sent, bounced, replied) for 29 Aug to today.
+**What I could NOT see:** your Gmail inboxes, Instagram DMs, WhatsApp, payment records, or the videos themselves (except the Fiverr demo files in the repo). Reply and client facts below come from your own logs. Where a log says a draft was "waiting for Ali", I don't know whether it was sent.
 
 ---
 
 ## 0. The short version
 
-- **You did not send ~200 emails.** Your master database records **1,289 brands contacted plus 14 bounces in about 6 weeks** (29 Aug to 6 Oct), from at least 3 Gmail accounts and an Instagram account. Peak day: **232 cold emails on 11 Sep**. (Confirmed)
-- **Result, per your notes:** 2 paying clients (Kierin NYC, Lord of the Beards), both at roughly $80, and a few warm replies that died after the reply. Your v2 doc measured about **0.2% reply rate** at 1,000+ sends. 2026 vendor benchmarks put the average cold email reply rate at about **3 to 4%**. You were roughly 15 to 20 times below average.
-- **The cause is not the wording.** It is five things together: a sending setup that looks like spam, targets that drifted away from the buyer, an offer and price that changed every few days, weak trust signals, and a sales process that lost the people who did reply.
-- **The uncomfortable part:** you already had a good plan (v2, 17 Sep) and did not follow it. v2 said: own domain, no Gmail blasts, 15 to 25 emails a day, one link, no candles, one price. Twelve days later you sent about 147 emails in one day to candle shops and to houses like Roja Parfums and Amouage, with a Fiverr link. **A new plan will fail the same way unless its rules are hard limits.** That is why this report ends with a one-page rule card (`QZI-OPERATING-RULES.md`).
-- **New direction:** sell **launch and paid-social video for independent fragrance brands, made from their bottle photos**, with one fixed price book, one sending identity on its own domain, 20 to 30 researched emails a day, an email that shows **a one-line film idea for their product**, and a reply path that ends in a **paid $250 pilot**, then a **monthly creative plan**.
-- **Honest economics:** done well, this channel at your volume probably produces a few pilots a month, not a full business. The money is in turning pilots into monthly work and in a second channel (ad agencies that need creative every month). Plan for that from day one.
-- **Timing is on your side right now.** Ramadan 2027 is expected to start around 8 Feb, Eid al-Fitr around 9 or 10 Mar, Valentine's Day falls inside Ramadan, UK Mother's Day is 7 Mar. Brands lock that creative in December and January. A fast, no-shoot video service is worth the most in the next 8 weeks.
+- **You did not send ~200 emails.** Counting from your logs: about **1,300 brands emailed from 29 Aug to 6 Oct**, then roughly **1,400 to 1,500 more emails** (first emails plus follow-ups) from 11 Oct to 1 Dec, plus about 250 WhatsApp messages and 40 Instagram DMs. Your "already contacted or checked" list has **3,567 domains**. Peak: **232 cold emails on 11 Sep**; **137 follow-ups on 28 Nov**.
+- **Results:** 3 clients you can name (Kierin NYC, Lord of the Beards, Maison Yusif). About 7 warm replies since October (ONE Fragrance House, Puzzle Parfum, Spiritum Paris, Universal Soul Company, Scent of Africa, Montevela, Audela). **No free demo film has turned into a confirmed paid order in the logs yet.**
+- **What changed in October was real progress.** Your own 30 Nov reply analysis found what works: a **recent, specific, checkable fact** (launch, award, milestone), the **first name**, a **free first film**, and a **yes/no question**. One batch got 2 yeses from 15 emails (~13%, against ~1% before). That is close to good practice.
+- **The main problem has moved.** In September the problem was getting replies. **Now it is turning yeses into payment.** Free films are given with no agreed next step, full rights to post, and a price that keeps changing ($30 in October emails, "from $20" to ONE, $59 to $899 on the November card, $990 to $4,900 monthly to Scent of Africa, $250 to $800 on Fiverr).
+- **Four things still break the system:**
+  1. **No discipline layer.** About 12 strategy and rule files, rules flipped every few days, three unmerged branches with different rules and different do-not-contact lists.
+  2. **Legal exposure.** The opt-out line was removed on 26 Oct "because it was prompting unsubscribes". There is no postal address. WhatsApp numbers were scraped from 2,800 websites. US, Canadian, UK and Australian law all require an opt-out in commercial email.
+  3. **Sending setup.** Still free Gmail at ~50 a day plus follow-up bursts, Drive and Instagram links, no domain, no website.
+  4. **Focus.** The fragrance email pool is "near exhausted" (your note, 29 Nov), so outreach spread to watches, jewellers, furniture, spirits, chocolate, eyewear, pens, leather, candles and skincare in one week. None of those has produced a positive reply yet.
+- **New direction:** keep the winning style. Add a **fit and budget check before any free film**, a **pre-agreed paid next step**, **one frozen price card**, **one sending identity on your own domain**, the **opt-out back in**, and **fragrance and grooming as the core**. Test only one adjacent category, and only once the late-November data is in.
+- **Timing is on your side.** Ramadan 2027 is expected to start around 8 Feb and Eid al-Fitr around 9 or 10 Mar. Valentine's Day falls inside Ramadan, and UK Mother's Day is 7 Mar. Brands lock this creative in December and January.
 
 ---
 
 ## 1. Executive diagnosis
 
-**Where you stand on 1 Dec 2026**
-
-| Area | State | Evidence |
+| Area | State on 1 Dec 2026 | Evidence |
 |---|---|---|
-| Product | Real and usable. Two brands paid for and accepted your films | Café Kiss (Kierin NYC), Oud Epiphany (Lord of the Beards) |
-| Demand signal | Thin but real. Careful early emails got warm replies | Kierin "weekly cadence", Perfume Shoppe Canada, Wild Self, Artei Phire |
-| Main channel (cold email) | Damaged. ~1,300 brands in your core market have already heard from you once, many 2 to 3 times from different accounts | master DB `contacted_batches` |
-| Revenue | Close to zero. 2 clients at about $80 | brief, closing rules |
-| Trust assets | Weak. No website, no testimonial, no reviews, location stated two different ways | brief says Islamabad, v2 and plans say Lahore |
-| Process | Strategy written many times, not followed | 7 strategy docs in 3 weeks, each overridden in execution |
+| Product | Real. Three brands used your films; one is an award winner | Café Kiss (Kierin NYC), Oud Epiphany (Lord of the Beards), The Beast / El Patrón / Bad Influence / Reborn (Maison Yusif, "2026 Fragrance Brand of the Year", Ghana Beauty Awards) |
+| Capacity | A small team now exists | Demo films assigned to Talha, Sufyan, Abdullah, Abdul Rahman, Abdul Basit (27 Nov) |
+| Getting replies | Much improved since October | Reply analysis 30 Nov; 2 of 15 on one batch |
+| Turning replies into money | Weak. Free films delivered, no paid conversion logged | Puzzle Parfum "genuinely loved it", no deal; ONE silent after SOLÉA demo |
+| Biggest live deal | Scent of Africa: monthly plans $990 / $1,990 / $4,900 proposed 10 Nov | Anancy demo promised by 18 Nov; delivery not logged |
+| Price | Unstable | 5+ price structures in 10 weeks |
+| Sending | Free Gmail, ~50/day, no domain or site | CLAUDE.md, send logs |
+| Compliance | Below legal minimum in main markets | No opt-out since 26 Oct, no postal address |
+| Market | Indie fragrance email pool largely used up | 3,567 domains touched; "fragrance pool near exhausted" (29 Nov) |
+| Process | Rules change faster than results can be measured | CLAUDE.md, OUTREACH-BRIEF.md, 3 open branches |
 
-**Biggest risk now:** another round of volume on the same setup. It burns what is left of the reachable market and may get the Gmail account flagged.
+**Biggest risk now:** more volume, more niches and more free films before the conversion step is fixed. You would burn the market, the team's time and possibly the Gmail account, with no revenue to show.
 
-**Biggest opportunity now:** Ramadan, Valentine's and spring launch creative for 2027, combined with your two real client films and a much tighter offer.
+**Biggest opportunity now:** about 7 warm fragrance leads, a client with a real award, and an 8-week seasonal window. Converting even 2 of the warm leads to monthly plans is worth more than another 1,000 cold emails.
 
 ---
 
@@ -47,87 +53,98 @@
 
 ### 2.1 Timeline (rebuilt from your files)
 
-| Date (2026) | What happened | Source file |
+| Date (2026) | What happened | Source |
 |---|---|---|
-| 29 Aug | Instagram DM blast from @qzilabsai: Velara sample, "$80", video attached. 3 polite declines (Atelier Materi, Parfum Satori, BDK), rest silent | IG audit |
-| 9 Sep | First researched email round: 41 emails, 5 styles, $80, 2 Drive links | Outreach report 9 Sep |
-| 10 Sep | IG DMs with no link and no price in the first message (a better format) | IG audit |
-| 11 Sep | **232 emails in one day.** 4 price versions ($20, $40, $60, $80), about 49 each | master DB |
-| 13 to 14 Sep | About 345 more, from a second and third account (qzilabs4u, qziwebdevelopers). $30 vs $300 test. Status notes say "Ted Davis" | master DB |
-| 17 Sep | v2 system written: own domain, warm-up, $350, 15 to 25 a day, no Drive links, no candles. Records ~0.2% reply rate | v2 doc |
-| 17 to 19 Sep | Closing rules written after 4 warm threads died after replying | v2 section H2 |
-| 19 Sep | "Free ad" offers to 5 brands, $80 to the rest. Still Gmail and Drive | batch B+E |
-| 22 Sep | About 80 emails across 24+ countries. Link rule flipped (Drive link now always raw) | brief |
-| 28 Sep | About 62 emails to **candle shops**, with lines like "$7,000 a year you're not getting" | 28 Sep batches |
-| 29 Sep | **About 147 emails in one day**, including Roja Parfums, Clive Christian, Amouage, Houbigant, with a Fiverr link | batches 3 to 8 |
-| 30 Sep to 6 Oct | Batches 9 to 19, about 250 more. Same 4-paragraph template, Fiverr + WhatsApp + up to 3 Drive links, Meta ads management offered | batches 9 to 14, DB |
-| 6 Oct to now | No logs in the repo | Unknown |
-
-Accounts used for outreach (from the DB notes): alisajidd565 (~307 rows), qzilabs4u (~249), qziwebdevelopers (~72), @qzilabsai on Instagram, and alibilaldua mentioned in plans. Plus an 85-brand Pakistan WhatsApp list.
+| 29 Aug | Instagram DM blast from @qzilabsai with Velara and "$80". 3 polite declines | IG audit |
+| 9 Sep | First researched round: 41 emails, 5 styles, $80, 2 Drive links | Outreach report |
+| 11 Sep | **232 emails in one day**, 4 prices ($20 / $40 / $60 / $80) | master DB |
+| 13 to 14 Sep | ~345 more from extra accounts (qzilabs4u, qziwebdevelopers); $30 vs $300 test; rows marked "Ted Davis" | master DB |
+| 17 Sep | v2 plan: own domain, warm-up, $350, 15 to 25 a day, no Drive links, no candles. Measured ~0.2% reply rate | v2 doc |
+| 17 to 19 Sep | 4 warm threads died after replying; closing rules written | v2 H2 |
+| 22 to 29 Sep | ~80 emails on 22 Sep across 24+ countries; 62 to candle shops with made-up revenue math; ~147 on 29 Sep incl. Roja, Amouage, Clive Christian with a Fiverr link | batches |
+| 30 Sep to 6 Oct | ~250 more; same 4-paragraph template; Fiverr + WhatsApp + 3 Drive links; Meta ads offered | batches 9 to 19 |
+| 11 to 13 Oct | **Free first ad, no advance** becomes the offer; "from $30" price card; Apollo leads | send logs |
+| 21 Oct | New rules: quote each brand's Instagram numbers in every email; original music line; Meta ads line | brief |
+| 26 Oct | **Opt-out line removed** ("it was prompting unsubscribes"). A/B test on 13 emails: no winner | brief, batch31 |
+| 29 Oct to 8 Nov | Yeses from ONE Fragrance House, Puzzle Parfum, Spiritum Paris. Free demos made. Parfums d'Elmar: "NO" after 3 chasers | send logs |
+| 4 Nov | New price card $59 to $899 (replaces the October one) | PRICE-CARD.md |
+| 9 Nov | WhatsApp kit: numbers scraped from ~2,800 websites, 167 brands | send log |
+| 10 Nov | Scent of Africa proposal sent: plans $990 / $1,990 / $4,900 a month; Anancy demo promised by 18 Nov | proposal |
+| 9 to 14 Nov | Jewellers and goldsmiths (~78), furniture (~100 incl. follow-ups); KISS vs IDEA split | send logs |
+| 14 Nov | Universal Soul (Sara) warm reply; confused by "free" plus "price card" | reply log |
+| 26 to 30 Nov | Batches 15 to 25 (~250) incl. watches, spirits, chocolate, eyewear, pens, candles, skincare. **137 follow-ups on 28 Nov.** No concepts in emails (28 Nov). Reply analysis and "winning style" (30 Nov) | batch files |
+| 27 Nov | Spec film MARINE for Bennett Winch (luggage) made and sent; 5 demo films assigned to team | films/, demo shortlist |
+| 1 Dec | 44 follow-ups; Lorier and BOLDR declined; Henson reply drafted | fu44 log |
 
 ### 2.2 What you did well (keep these)
 
-- **Real research per brand.** Most openers name a real product, launch or founder detail. Most cold emailers never do this.
-- **Verified addresses only.** You refused to guess info@ patterns. Only 14 bounces recorded in ~1,300. This is a genuine strength.
-- **Honesty rules.** The brief bans invented clients, testimonials and numbers. Keep this rule; enforce it harder (see 2.4).
-- **Opt-out line in every email.**
-- **Good thinking at times.** v2 and the closing rules were mostly right. The failure was doing something else.
-- **The smoke argument.** "Oud and bakhoor are smoke, and smoke is the one thing a photo cannot show" is a true, specific reason why this product needs video. Keep it.
+- **Your 30 Nov reply analysis.** It is the most useful document in the repo. It found the right pattern from real replies, not theory.
+- **Recent, checkable hooks and first names.** This is what moved replies from ~1% to ~13% on the best batch.
+- **A low-effort yes/no ask.** "Shall I make it? A simple yes is enough." Keep it.
+- **Verified addresses only.** Bounces stayed low across thousands of sends.
+- **Claim checking.** Your logs corrected "No. 1 perfume brand of Ghana" to the exact award name. That is the right instinct.
+- **A real client with a real award** (Maison Yusif), live on their Instagram.
+- **Draft-only rule for warm leads** (11 Nov). Replies and proposals are handled by a human. Correct.
+- **The smoke argument** for oud and bakhoor: true, specific, and only video can show it.
 
 ### 2.3 What went wrong, ranked by damage
 
-1. **Volume on the wrong setup.** 100 to 232 cold emails a day from free Gmail accounts, rotating between accounts, with 2 to 3 links each. Email providers read that pattern as spam. A 0.2% reply rate is what you would expect if much of it landed in spam or Promotions. (I can't prove placement from here; a seed test can.)
-2. **No stable offer.** Prices shown or quoted in about 3 weeks: $10, $20, $30, $40, $50, $60, $80, $150, $250, $300, $350, $400, $500, $800 and "free". Anyone comparing two of your emails, or your email with your Fiverr gig, sees chaos.
-3. **Price fell to zero after buyers asked.** Your own closing rules record $80 to $60 to $50 to $40 to $20 to $10 to free inside real threads. That teaches the buyer the work has no value.
-4. **Target drift.** Your own rule: perfume and beard only. Reality: 370 of 587 rows in `QZI-prospects-chrome.csv` are home fragrance or candles, and 29 Sep went to giant houses your own plan excluded. A shop selling $25 candles cannot pay $250. Giant houses have agencies, legal review and AI policies, and a Fiverr link to them ends the conversation.
-5. **Template fatigue that looked like personalization.** In batches 9 to 14 the same lines repeat dozens of times: "A great product and a well-known product are two different things" (59 times), "Making a great product is the hard part" (57), "Great products don't sell themselves" (51). Many openers just reword the brand's About page back to them. That is not an observation. It reads as a mail merge.
-6. **Too many asks.** Late emails offer a film, music, ownership, ongoing ads, creatives, snippet shots, Meta ads management, "more work", "the full range of services", and three reply channels (email, WhatsApp, Fiverr). When there are many choices, people pick none.
-7. **Trust gaps.** No website. Drive links (permission screens, blocked on some company networks, look amateur, and at least 4 different file IDs for "Café Kiss"). Fiverr link (signals a cheap marketplace seller). Location given as Islamabad in one file and Lahore in others. No postal address (US law requires one).
-8. **The close leaked.** All 4 warm threads in mid-September died after the prospect replied: a car commercial sent to a perfume brand that asked about realism, a location question dodged, price moved, no website when someone went looking, "tomorrow" delivered late, chasing messages. The cold email did its job there; the follow-through did not.
-9. **Rules changed every few days.** Drive links "never raw" (17 Sep), then "always raw" (22 Sep). AI "never lead with it", then "Realistic AI commercials are what I do best" as the core line. Price "never in email", then "$80", then "free". With rules changing this often, no result could ever be learned.
-10. **Tests that could not produce an answer.** The 11 Sep price test sent about 49 emails per price. At 0.2% that is about 0.1 replies per price. Even at a healthy 3% you would need over 1,000 emails per version to see a 2-point difference (see section 15).
+1. **Free films with no path to payment.** Each yes became a promised free film, with full rights to post, no agreed next step and no budget check. The result so far: loved demos, no paid orders in the logs. Free work without a pre-agreed next step is a gift, not a sale.
+2. **Price chaos, still.** In 10 weeks: $10 to $80 (Sep), "from $30" (Oct emails), "from $20" (told to ONE), $59 to $899 (4 Nov card), $25 to $899 plus $990 / $1,990 / $4,900 plans (Scent of Africa), $250 / $400 / $800 (Fiverr), ~$429 a month (internal plan guide). A buyer who compares two messages sees a different business each time.
+3. **Rules change faster than results come in.** The concept line was added (12 Nov), then banned (28 Nov), even though your own analysis says the warmest reply came from a one-line concept. Café Kiss was removed from emails (21 Oct), then used again (1 Dec). The Instagram-numbers rule (21 Oct) was disproved by your own data (Whif), but it is still in the brief.
+4. **Legal minimums dropped.** No opt-out since 26 Oct and no postal address. An unsubscribe is not a loss. It is someone who would otherwise press "spam".
+5. **Volume bursts from free Gmail.** ~50 a day plus 137 follow-ups in one day, with Drive, Instagram, Fiverr and WhatsApp links. Email providers read this as spam.
+6. **Category spread.** 10+ new categories in one week (26 to 29 Nov) with no budget logic and no proof in those categories. Your own analysis: "All the engagement came from small founder-run niche perfume houses."
+7. **Too many asks in each email.** Film, original music, Meta ads, WhatsApp, Fiverr, price card, 2 to 4 links.
+8. **Promises you can't control.** "Confident it will perform better than your average post" (Parfums d'Elmar). "Original and trending music" next to "no copyright issues". A free full ad with a "tracked link" so furniture brands can see what it sells, made for every yes.
+9. **Deadlines at risk.** The Scent of Africa demo was promised by 18 Nov. Its delivery is not logged. If it slipped, it hurts your biggest open deal.
+10. **Process split across branches.** `main` has an old brief and 2,531 known domains. The newest branch has 3,567 known domains and different rules. The furniture branch has its own list. Two sessions shared one Gmail daily cap. That is how brands get emailed twice and rules get lost.
 
 ### 2.4 Things that need your attention now (honesty and legal risk)
 
-- **"Ted Davis".** About 288 rows sent 13 to 14 Sep from qzilabs4u carry the note "Ted Davis". If those emails were signed with that name, that was a false identity. It breaks your own honesty rule, and US law (CAN-SPAM) bans misleading sender information. Confirm what it was and never repeat it.
-- **Maison Yusif.** Your 28 Sep note says: "The Beast is NOT used (Yusif hasn't approved it yet)." From 29 Sep, 100+ emails described The Beast and The Apex as "both for Maison Yusif" right next to "client work". If Maison Yusif did not commission or approve these, the emails implied a client relationship you did not have. Confirm the status. If not approved, stop using the name.
-- **Erba Pura shows a real brand's product (Sospiro) without permission.** It also had a morphing bottle and misspelled label. Remove it from anything public, or get written permission.
-- **"You own 100% of the music."** If the music comes from an AI music tool, you cannot promise ownership. The US Copyright Office's position is that purely AI-generated material is not protected by copyright, and Suno's paid plans grant commercial-use rights while saying no copyright may exist in the output. Change the promise to "licensed for commercial use" unless a human composes it. Check your tool's current terms before every client delivery.
-- **"Unlimited revisions"** on the Fiverr gig. With AI footage, a client can ask for endless creative changes. Keep product-accuracy fixes open; cap creative changes at 2 rounds.
-- **Countries with stricter rules.** You emailed Germany and Italy, where cold B2B email generally needs prior consent, and UK sole traders, who are treated like individuals. See section 14.
+- **"Ted Davis" (September).** About 288 rows sent 13 to 14 Sep carry the note "Ted Davis". If emails were signed with that name, that was a false identity, which US law bans in commercial email. Confirm what it was and never repeat it.
+- **Opt-out removed.** Put it back in every cold email and follow-up (section 14).
+- **WhatsApp numbers scraped from websites.** WhatsApp's business rules expect people to opt in before a business messages them. Cold messages to scraped numbers risk your WhatsApp account being banned. Message only numbers a brand publishes for business enquiries, one by one, never in bulk.
+- **"Original and trending music."** If "trending" means popular songs, brands can't legally use them in ads on business accounts, and it contradicts "no copyright issues". If it means "in a current style", say that. If the music comes from an AI tool, promise "licensed for commercial use", not "100% ownership": the US Copyright Office's view is that purely AI-generated material isn't protected, and Suno's paid plans grant commercial use while saying copyright may not exist in the output.
+- **Erba Pura** shows a real brand's product (Sospiro) without permission. Keep it out of anything public.
+- **Spec films of other brands' products** (Bennett Winch MARINE, demos for Furlan Marri, Isle of Harris, Pump Street, MONC). Sending a private demo to the brand is normal. Posting it publicly without their written permission is not.
+- **Performance promises.** Never promise a result you don't control ("beats your average post").
+- **Countries where cold B2B email needs consent:** Germany, Austria, Italy (and UK sole traders). Your Esxence and Pitti batches went heavily to Italy (section 14).
+- **Resolved:** Maison Yusif is a real client, the films are live on their Instagram, and the award wording has been checked. My earlier concern about naming them is withdrawn.
 
-### 2.5 Claims in your prompt that your files contradict
+### 2.5 Claims in your prompt that the files contradict
 
-- "Approximately 200 personalized emails": your files show about 1,300 brands contacted.
-- "A portfolio video of approximately 69 MB": that is `Portfolio Video-2.mp4` (Velara). Your September plans already retired it as a lead asset. Your current proof is Café Kiss and the beard oil ad. Section 13 still answers the 69 MB question: never attach it.
-- The prompt asks me to analyse "how we used video links". The pattern was: 1 to 3 raw Google Drive links per email, plus Fiverr. Section 13 replaces this.
+- "Approximately 200 personalized emails": the files show thousands (see section 0).
+- "A portfolio video of approximately 69 MB": that is `Portfolio Video-2.mp4` (Velara), retired as a lead asset in September. Your current proof is the Maison Yusif films, Café Kiss and the beard oil ad. Section 13 still answers the question: never attach it.
+- "Solo operator" (old brief) vs "my small team" (30 Nov pitch): the team now exists, so the new line is true. Update the brief.
 
-### 2.6 Your business profile (confirmed vs assumed vs unknown)
+### 2.6 Business profile (confirmed vs assumed vs unknown)
 
-| # | Item | Confirmed | Assumption / Unknown |
+| # | Item | Confirmed | Unknown / assumption |
 |---|---|---|---|
-| 1 | Business model | Solo operator, project fees for short product films. Fiverr gig live | Unknown: monthly revenue, hours available per week |
-| 2 | Services | 15 to 60s product films from product photos, edit, grade, captions, music, sound, all aspect ratios, 4K | Voiceover offered but unclear if delivered before. "Meta ads management" offered without evidence you have done it |
-| 3 | Customers so far | Kierin NYC (perfume), Lord of the Beards (beard oil) | Maison Yusif and Lonéz Scents: status unclear |
-| 4 | Strongest selling points | No shoot, nothing shipped, fast, bottle kept accurate, fragrance focus | "Faster than an agency" is likely true but untested in writing |
-| 5 | Positioning | Shifted between "cinematic", "AI commercials", "realistic AI", "UGC" | None held for more than a week |
-| 6 | Pricing | Fiverr $250 / $400 / $800 (29 Sep). Email: no price, then many prices | Unknown which Fiverr version is live today |
-| 7 | Delivery | Fiverr says 2 / 4 / 7 days | Real turnaround on client jobs unknown; one "tomorrow" was late |
-| 8 | Proof assets | Café Kiss (client), beard oil ad (client), Velara (fictional spec), Erba Pura (spec on real brand) | Permission to name Kierin? Any testimonial? |
-| 9 | Previous outreach | ~1,300 emails, ~40 IG DMs, 85-brand WhatsApp list built | Replies after 6 Oct unknown |
-| 10 | Biggest improvements | Sending setup, offer, targeting, close, proof | Covered in sections 3 to 16 |
+| 1 | Business model | Project fees for short product films; monthly plans proposed; Fiverr gig live | Monthly revenue; whether the team is paid |
+| 2 | Services | 5 to 60s films from product photos, 3D-rebuilt product, edit, grade, captions, original music, voice-over, all formats | "Meta ads management" offered; no evidence it has been delivered for a client |
+| 3 | Clients | Kierin NYC, Lord of the Beards, Maison Yusif | Amounts paid; whether Maison Yusif is on a monthly fee |
+| 4 | Selling points | No shoot, nothing shipped, fast, bottle accuracy, fragrance taste, award-winning client | Real average turnaround |
+| 5 | Positioning | "Cinematic AI ads for independent brands, in each brand's style" | Changes weekly |
+| 6 | Pricing | Nov card $59 to $899; plans $990 / $1,990 / $4,900 | Which card Ali has approved as final |
+| 7 | Delivery | Card says 3 to 5 working days | One promised deadline (18 Nov) not confirmed as met |
+| 8 | Proof | Maison Yusif reels and award, Café Kiss, beard oil ad, Puzzle Parfum film (permission?) | Testimonials: none logged |
+| 9 | Outreach so far | ~2,700+ emails, ~250 WhatsApp, ~40 DMs | Exact counts (pull from Gmail) |
+| 10 | Biggest improvements | Conversion step, price, compliance, sending setup, focus | Sections 3 to 16 |
 
 ---
 
 ## 3. Biggest strategic weaknesses (fix in this order)
 
-1. **No discipline layer.** Plans get written, then overridden in the next session. Fix: the one-page rule card (`QZI-OPERATING-RULES.md`). Rules change only at the weekly review, one rule at a time.
-2. **Sending identity.** Fix: one person, one real name, one domain, warmed up, 20 to 30 emails a day. (Section 14)
-3. **Offer and price chaos.** Fix: one price book, on your site and on Fiverr, identical. (Section 6)
-4. **The close.** Fix: a reply playbook with a free 5-second test in 48 hours, then a paid pilot. (Sections 11 and 16)
-5. **Targeting.** Fix: independent fragrance brands with budget signals (running Meta ads, $60+ bottles, launches). Drop candles and giant houses. (Section 5)
-6. **Proof.** Fix: a one-page site, permission to name Kierin NYC, one testimonial, and "these photos went in, this film came out". (Section 13)
-7. **Copy.** Fix last. Good copy cannot rescue 1 to 6.
+1. **Free yes, no money.** Fix: fit and budget check before any free film, a pre-agreed paid next step, and data in exchange. (Sections 6 and 11)
+2. **No discipline layer.** Fix: one rule card (`QZI-OPERATING-RULES.md`), one branch as the source of truth, rules change only at the weekly review. (Section 16)
+3. **Price chaos.** Fix: freeze the November card; quote at most 3 numbers. (Section 6)
+4. **Compliance.** Fix: opt-out and postal address back in; no scraped WhatsApp; skip consent-only countries. (Section 14)
+5. **Sending identity.** Fix: own domain, one inbox, 20 to 30 a day, one link to your own site. (Section 14)
+6. **Focus.** Fix: fragrance and grooming as core; one adjacent test at most. (Section 5)
+7. **Proof.** Fix: a one-page site with Maison Yusif (award), Café Kiss and "photos in, film out". (Section 13)
+8. **Copy.** Mostly fixed by your own reply analysis; small changes in section 8.
 
 ---
 
@@ -135,52 +152,50 @@ Accounts used for outreach (from the DB notes): alisajidd565 (~307 rows), qzilab
 
 ### 4.1 What you actually sell
 
-Not "AI videos". Not "cinematic films". You sell **fresh video for a fragrance brand's launches and ads, fast, without a shoot.** The film is what they receive. The value is: they have something that moves for the launch, the season or the ad account, at a cost and speed a shoot cannot match.
+Not "AI ads" and not "cinematic films". You sell **fresh video for a fragrance brand's launches and ads, fast, without a shoot**, and then **a steady monthly supply of it**. The film is what they receive. The value is having something that moves for the launch, the season or the ad account, at a cost and speed a shoot cannot match.
 
-What the buyer says to themselves, in their own words:
+What the buyer says to themselves:
 - "Valentine's / Ramadan / our new launch is coming and we have nothing that moves."
 - "Our ads are all still photos and they're getting tired."
 - "A shoot costs thousands, takes weeks, and I'd have to ship bottles."
 
 ### 4.2 Positioning statement
 
-**Internal:** For independent fragrance brands that need video for launches and paid social, QZI Labs makes short product films from the bottle photos they already have, in about 5 working days, at a fixed price. Unlike a studio shoot, nothing is shipped or scheduled. Unlike do-it-yourself AI tools, a person designs the concept, directs, edits and scores every film, and keeps the bottle accurate.
+**Internal:** For independent fragrance and grooming brands that need video for launches and paid social, QZI Labs makes short product films from the photos they already have, in 3 to 5 working days, at fixed prices, and keeps it coming every month. Unlike a studio shoot, nothing is shipped or scheduled. Unlike do-it-yourself AI tools, a team designs, directs, edits and scores every film and keeps the bottle exact.
 
-**Public, one line:** *Product films for fragrance brands, made from your bottle photos. No shoot. Five working days.*
+**Public, one line:** *Product films for fragrance brands, made from your bottle photos. No shoot. Ready in days.*
 
 ### 4.3 Where you sit in the market (2026 price research)
 
-| Option | Typical price per finished ad | What the buyer gets | Weakness you can use |
-|---|---|---|---|
-| DIY AI video tools | about $1 to $15 | Fast, cheap, generic | Needs skill and time; bottles drift; looks templated |
-| Cheap AI sellers / bulk studios | about $39 to $200 | Volume | Little concept thinking, little fragrance taste |
-| Freelance video creators | about $100 to $500 | Human-made | Usually needs the product shipped and filmed |
-| Managed agencies / studios | about $800 to $2,000+ | Strategy, polish | Slow, expensive, minimums |
-| **QZI Labs (proposed)** | **$250 pilot, $650 pack, monthly plan** | Concept + accurate bottle + fast + no shipping | Few reviews yet, solo capacity |
+| Option | Typical price per finished ad | Weakness you can use |
+|---|---|---|
+| DIY AI video tools | about $1 to $15 | Needs skill and time; bottles drift; looks templated |
+| Cheap AI sellers / bulk studios | about $39 to $200 | Little concept thinking or fragrance taste |
+| Freelance video creators | about $100 to $500 | Usually need the product shipped and filmed |
+| Managed agencies / studios | about $800 to $2,000+ | Slow, expensive, minimums |
+| **QZI Labs (November card)** | **$119 to $899 per film; monthly $990 to $4,900** | Few testimonials yet |
 
-(Price bands are from vendor guides, which have reasons to show low prices. Treat them as rough.)
+(Vendor guides have reasons to show low prices. Treat these as rough.)
 
-**Your real edge:** fragrance focus (turning notes into images), product accuracy, speed, no shipping, and a price between DIY and agency.
-**Not an edge:** "AI" (everyone has it, tools cost dollars), "cinematic" (every competitor says it), "4K" (commodity).
-**Real threat:** DIY tools keep getting better and cheaper. What they cannot sell is taste, a good concept and accountability. That is why the email must show a concept, not a list of features.
+**Your real edge:** fragrance focus (notes into images), bottle accuracy, speed, no shipping, an award-winning client, a team, and a price between DIY and agency.
+**Not an edge:** "AI", "cinematic", "4K". Everyone says these.
+**Real threat:** DIY tools keep getting cheaper and better. What they can't sell is taste, a good idea, accuracy and someone accountable.
 
 ### 4.4 Say it is AI, plainly and once
 
-Your brief says hide AI in cold email. I recommend the opposite: one plain clause, as method, never as headline. Reasons:
-- 2026 surveys show trust drops sharply when people **suspect** hidden AI. A Harris Poll for the 4As (June 2026) found 73% would be less likely to trust an ad they suspected was made with AI. DoubleVerify (July 2026) found 42% are put off by low-quality "uncanny" AI ads, while 40% view polished, professional AI ads positively. Quality and honesty matter more than the label.
-- Your buyer is a brand, not a shopper. If they learn after paying that it was AI, you lose the client and the referral. Saying it first costs you a few replies from people who would never have bought.
-- It filters out anti-AI brands early (4160 Tuesdays replied "I avoid AI"; Solstice Scents' bio says "No AI"). They are not buyers, and surprised anti-AI recipients are the ones who press "spam".
-- Treat it as a test variable (section 15), but disclosure is the default.
+Your current KISS template already says "cinematic AI ads". Keep that honesty, but phrase it as method, not headline. Why:
+- 2026 surveys: a Harris Poll for the 4As (June 2026) found 73% would trust an ad less if they **suspected** it used AI. DoubleVerify (July 2026) found 42% are put off by low-quality "uncanny" AI ads, while 40% view polished AI ads positively. Quality and honesty decide the reaction, not the label.
+- It filters out anti-AI brands early (Fleurit: "We do not use AI"; 4160 Tuesdays: "I avoid AI"). Accept those gracefully, as your analysis says.
 
 ### 4.5 Words to use and avoid
 
 | Use | Avoid |
 |---|---|
 | product film, ad film, launch film | AI commercial, AI video, UGC |
-| from your bottle photos, no shoot, nothing to ship | revolutionary, cutting-edge, studio-quality |
-| 5 working days, fixed price | cheap, affordable, discount, free (except the 5-second test) |
-| concept, scene, notes, mood | "we excel", "what I do best", "my studio" (you are one person) |
-| made with AI, finished by hand | "100% ownership of the music" (unless true) |
+| from your bottle photos, no shoot, nothing to ship | revolutionary, studio-quality, industry-leading |
+| made with AI, finished by hand | "100% ownership of the music", "trending music" |
+| ready in days, fixed price | "from $20", "from $30", "affordable" |
+| first name, their product, their recent news | their follower counts, their engagement rate |
 
 ---
 
@@ -188,144 +203,150 @@ Your brief says hide AI in cold email. I recommend the opposite: one plain claus
 
 ### 5.1 Segments, in priority order
 
-**A. Independent fragrance brands selling direct (US, UK limited companies, Canada and Australia with care).** Primary.
+**A. Independent fragrance brands selling direct (US, UK limited companies, France; Canada and Australia with care).** Core.
 Contact them when most of these are true:
-- Own online store; bottles priced about $60 to $250; 3 to 30 products.
-- Launched something in the last 90 days, or has a seasonal or gift collection.
-- Instagram roughly 2k to 100k followers, mostly still photos.
-- **Active ads in the Meta Ad Library.** This is the strongest sign they have a budget for creative.
-- A named founder or marketing person on the site or Instagram.
+- A recent, checkable event: launch, award, fair (Esxence, Pitti Fragranze), new stockist, milestone.
+- Own online store; bottles about $60 to $250; 3 to 30 products.
+- Active ads in the **Meta Ad Library** (strongest budget signal) or regular paid collaborations.
+- A named founder or marketing person.
+- Your own data: **all positive replies came from small, founder-run niche perfume houses.**
 
-**B. Gulf and Arabian fragrance houses selling direct (UAE, Saudi Arabia, Kuwait, Qatar).** Primary for the next 8 weeks.
-- Oud, bakhoor and attar lines; Ramadan and Eid gift sets; active Meta ads.
-- Why now: Ramadan creative is planned in December and January. Pakistan is 1 hour ahead of the UAE, so you share working hours. The smoke argument is strongest here.
-- Caveat: untested. Larger houses may have in-house teams. Treat as a test of about 75 brands.
+**B. Gulf and Arabian fragrance houses selling direct (UAE, Saudi Arabia, Kuwait, Qatar).** Core for the next 8 weeks.
+- Oud, bakhoor, attar; Ramadan and Eid gift sets; active Meta ads.
+- Pakistan is one hour ahead of the UAE. Ramadan creative is planned in December and January. Maison Yusif's African award gives you credibility with heritage-led houses.
+- Caveat: barely tested. Treat as a test of about 75 brands.
 
-**C. Ad agencies and freelance media buyers who run Meta or TikTok ads for beauty and fragrance brands.** Separate test track.
-- They need several genuinely different creatives per client every month. Meta's current ad system treats near-identical ads as one and rewards distinct concepts, so creative is often their bottleneck.
-- One agency can mean many brands and recurring work. They judge on results, so "AI" bothers them less.
-- Hypothesis, not proven. Test with 50 agencies.
+**C. Beard and grooming brands.** Core but small. One client film (Lord of the Beards).
 
-**D. Beard and men's grooming brands.** Secondary. You have one real client film for proof.
+**D. Ad agencies and freelance media buyers** who run Meta or TikTok ads for beauty and fragrance brands. Separate test track.
+- Meta's current system treats near-identical ads as one and rewards distinct concepts, so agencies need fresh creative every month. One agency can bring many brands.
+- A hypothesis. Test with 50.
 
-**E. Pakistani fragrance brands via WhatsApp.** For proof, not income: named testimonials and a case study with real numbers, paid in PKR. Cap this at about 10% of your time.
+**E. Pakistan local brands via WhatsApp.** For testimonials and a case study with real numbers. Max 10% of time. Only published business numbers.
 
-**Drop completely**
-- Candles and home fragrance (too little budget per sale).
-- Giant and heritage houses (Amouage, Roja, Clive Christian, Houbigant and similar).
+**Pause now**
+- Watches, jewellers, goldsmiths, furniture, spirits, chocolate, eyewear, pens, leather goods, candles, skincare. No positive replies yet, and your proof is fragrance. Let the late-November batches run 3 weeks. Then choose **at most one** adjacent category, only if it produced a positive reply, and test it properly (section 15).
+
+**Drop**
+- Giant and heritage houses (Amouage, Roja, Clive Christian and similar).
 - Retailers and marketplaces.
-- Brands with "no AI" statements.
-- Cold email to Germany, Austria and Italy, and to UK sole traders (consent rules, section 14).
+- Brands that say "no AI".
+- Cold email to Germany, Austria, Italy, and UK sole traders.
 
-### 5.2 Who decides, and what they care about
+### 5.2 The fragrance pool is used up by email. Where new fragrance leads come from
 
-| Person | Where | What keeps them busy | What they fear | What makes them reply | Message focus |
-|---|---|---|---|---|---|
-| **Founder-perfumer** | Small house, 1 to 5 people | Making scents, wholesale, packing orders, Instagram | Looking cheap or fake; AI cheapening their craft | A concept that shows you understood *their* scent | One concept line, respect for craft, realism, short |
-| **Founder-operator** | Growth DTC brand, 5 to 20 people | Ads, launches, cash flow, stock | Wasting money on creative that doesn't sell | Speed, formats for ads, a clear price | Launch timing, formats, fixed price, no shoot |
-| **Marketing or brand manager** | Mid-size, often Gulf | Campaign calendar, approvals, agencies | A supplier who misses deadlines or embarrasses them | Reliability, process, invoices, revisions policy | Turnaround, formats, revision rule, payment method |
-| **Agency owner or media buyer** | Performance agency | Many clients, creative fatigue, reporting | Creative that doesn't perform; supplier flakiness | Volume, consistency, white-label, margin | Per-concept price, turnaround promise, white-label |
+1. **Launch moments.** Track new releases (Fragrantica new releases, brand Instagram, press). Email within 2 weeks of a launch. Your best replies came from fresh events.
+2. **Fair and award lists.** Esxence, Pitti Fragranze, Beautyworld Middle East (Dubai), Paris fragrance fairs, Art and Olfaction Awards, Fragrance Foundation shortlists. Skip Italian and German companies by email.
+3. **Gulf houses** (segment B).
+4. **Instagram DMs** to founders without a published email: one-to-one, no link in the first message.
+5. **Re-contact after 90 days**, only for best-fit brands that got the weak September email and never replied. One new-style email with a real new reason. Never anyone who declined or asked to stop.
 
-**Objections to expect, by frequency (from your threads and the research):**
-1. "Will it look like our real bottle?" (Kierin's first question)
-2. "Is this AI? We don't do AI."
-3. "How much?" and "Why so cheap / so expensive?"
-4. "Where are you based?" (killed the Perfume Shoppe thread when dodged)
-5. "We already have an agency / designer."
-6. "Not now."
+### 5.3 Who decides and what they care about
 
-### 5.3 What the buyer already spends money on
+| Person | Keeps them busy | Fears | Makes them reply | Message focus |
+|---|---|---|---|---|
+| **Founder-perfumer** (1 to 5 people) | Making scents, orders, Instagram | Looking cheap or fake; AI cheapening the craft | You noticed *their* news and product | Their event, a tiny yes/no ask, realism |
+| **Founder-operator** (5 to 20) | Ads, launches, cash, stock | Paying for creative that doesn't sell | Speed, ad formats, low risk | Launch timing, formats, free demo then fixed price |
+| **Marketing / brand manager** (often Gulf) | Calendar, approvals, agencies | A supplier who misses deadlines | Reliability and process | Turnaround, formats, revision rule, invoices |
+| **Agency owner / media buyer** | Many clients, creative fatigue | Creative that flops; flaky suppliers | Volume, margin, white-label | Per-film wholesale rate, turnaround promise |
 
-Product photography, packaging, influencer gifting and paid social. Video is usually the missing piece because it needs a shoot. Your email should sit inside their existing spend ("video versions of the ads you already run") rather than ask for a new budget line.
+**Objections you have actually met:** "Will it look like our real bottle?" (Kierin) · "We do not use AI" (Fleurit) · "We make our own AI video" (Parfums d'Elmar) · "Random generic requests" (Naughton & Wilson) · "What does free mean, and why a price card?" (Universal Soul) · "Where are you located?" (Perfume Shoppe) · "Not commissioning new work now" (BOLDR, Lorier).
 
 ---
 
 ## 6. Improved commercial offer
 
-### 6.1 The price book (one version, everywhere)
+### 6.1 Freeze one price card
 
-| Package | What they get | Price | Time |
-|---|---|---|---|
-| **Bottle test** | A 5-second shot of *their* bottle in motion, made from their photos, watermarked. Only for people who reply with interest | Free | 48 hours |
-| **Pilot film** | 1 concept. 15-second film + 6-second cutdown. 9:16, 4:5, 1:1. Music licensed for commercial use. 2 creative revision rounds. Bottle-accuracy fixes until it matches | **$250** | 5 working days |
-| **Launch pack** | 3 different concepts, each 15s + 6s, all formats | **$650** | 7 to 10 working days |
-| **Monthly creative** | 4 new concepts a month + cutdowns, priority turnaround | **from $1,100 / month**, 3-month start | Ongoing |
-| **Agency rate** | Per concept (15s + 6s, all formats), white-label | **$225**, minimum 4 a month. First one $200 | 5 working days |
-| Extras | Extra product +$100. Voiceover +$40. Rush (3 days) +50% | | |
+Don't invent new prices. **Freeze the November card** (already sent to Universal Soul and Scent of Africa) until 1 Feb 2027. Changing it again would add a sixth price structure.
 
-**Payment:** pilot 50% to start, 50% on delivery. Monthly paid in advance. Invoice through Payoneer, Wise or PayPal. Never send raw personal bank details.
+| Package | Price | What |
+|---|---|---|
+| Image ad | $25 | One cinematic still |
+| Snippet | $59 | 5 to 10s, one shot |
+| Starter Ad | $119 | 15s, music and captions, 1 revision |
+| Creative Ad | $189 | 15 to 20s, concept and script by you, VO, 2 revisions |
+| **Directed Ad (launch film)** | **$299** | 15 to 20s, client direction, storyboard approval, 2 revisions |
+| Short Film / Plus | $399 / $479 | 25 to 30s |
+| Signature Film | $899 | 60s, with 15s and 6s cutdowns |
+| **Monthly: Presence / Growth / Master** | **$990 / $1,990 / $4,900** | As in the Scent of Africa proposal |
 
-### 6.2 Why these numbers
-
-- $250 matches your current Fiverr Basic price, so an email and the gig can never contradict each other.
-- It sits above DIY tools and cheap AI sellers and well below agencies, which is where your proof lets you compete today.
-- $80 was too low to be believed by a brand selling a $150 bottle and too low to pay for your time once revisions start.
+**What changes**
+- **Quote at most 3 numbers in any message:** "Single films from $119, a launch film is $299, and monthly plans start at $990." Send the full card only on request.
+- **Retire** "from $20", "from $30", and the internal "~$429 a month" guide. They contradict the card.
+- **Correct ONE Fragrance House gently** in the next message: "Our current card replaced the October one."
+- **Fiverr:** map the gig to the card (Fiverr can be ~20% higher to cover its fee), replace "unlimited revisions" with "2 creative rounds, bottle-accuracy fixes until it matches", replace "100% music ownership" with "licensed for commercial use".
+- **Never lower a number; change the scope** ("a 10-second snippet is $59").
 - Raise prices after 3 written testimonials, not before.
-- The pilot is what the email sells. **The monthly plan is the business.** Every pilot delivery should end with a monthly proposal.
 
-### 6.3 Rules that protect the price
+### 6.2 Keep the free film, but make it sell
 
-- **Never move the number. Move the scope.** "A 10-second version is $180" is fine. "OK, $150 then" is not.
-- No discounts for cold leads.
-- One optional exception: the first 3 pilot clients who agree to a named testimonial and case study pay $200. Say why, and say it ends after 3.
-- Free work only in one form: the 5-second bottle test, only after a reply. No free full ads. Free full ads attract people who want free things, cost you 3 to 4 hours each, and your 19 Sep "free ad" batch shows no recorded result.
+Your data says the free first film is the strongest reply driver (5 of 7 positive replies). Keep it. But today it is the whole product, given away with no next step, so loved demos don't turn into orders. Change the rules around it:
 
-### 6.4 Fix the Fiverr gig to match
+| Rule | Why |
+|---|---|
+| **Fit check before making it:** independent brand, bottle $60+, active social or ads, a named decision-maker replied | Your team's hours are the real cost of each free film |
+| **Budget check in the yes-reply** (script in 11.5): "If you like it, would a launch film ($299) or a monthly plan (from $990) be realistic in the next 2 to 3 months?" | Agrees the paid next step **before** you invest hours |
+| **Fair exchange:** they can post it with a "film by QZI Labs" credit, and they share the post's 7-day numbers (views, saves, link clicks) | Turns free films into case studies and proof |
+| **Short and single:** one product, 15 seconds, one concept | Shows quality without giving away a campaign |
+| **Capacity cap:** max 4 free films in production at once; the rest are queued with a date | Protects paid work and deadlines |
+| **Deliver with an offer:** every free film is delivered with one specific paid proposal (e.g. 3 films for their launch at $299 each, or Presence at $990) and a date | A loved film with no offer is a gift |
+| **Review the numbers:** after 10 free films, if fewer than 2 became paid, shrink the free film to a 5 to 10s snippet | Stops a free-work habit that doesn't pay |
 
-- Replace "unlimited revisions" with "2 creative revision rounds, bottle-accuracy fixes unlimited".
-- Replace "100% ownership of the music" with "music licensed for commercial use" unless you compose it.
-- Match Standard to the Launch pack logic (different concepts beat longer films for ads).
-- Remove "candles, skincare" if you keep fragrance and grooming focus.
-
-### 6.5 Honest economics (planning assumptions, not a forecast)
+### 6.3 Honest economics (planning assumptions, not a forecast)
 
 | Step | Per month | Basis |
 |---|---|---|
-| Emails sent (new prospects) | ~500 | 25 a day, 20 days |
-| Replies | 15 to 25 (3 to 5%) | 2026 benchmark averages; yours were far lower before |
-| Positive replies | 5 to 10 (1 to 2%) | Assumption |
-| Pilots sold | 2 to 3 | ~30% of positive replies, assumption |
-| Pilot revenue | $500 to $750 | at $250 |
-| Pilots that become monthly | ~1 every month or two | ~30 to 50%, assumption |
+| New cold emails | ~500 | 25 a day, 20 days, one inbox |
+| Positive replies (yes to a free film) | 15 to 30 (3 to 6%) | Your Oct to Nov results, adjusted down for a cooler market |
+| Free films made (after fit and budget check) | 8 to 12 | Team capacity cap |
+| First paid orders | 2 to 4 (~25% of free films) | Target, not yet achieved |
+| First-order revenue | $600 to $1,200 | ~$299 average |
+| New monthly clients | ~1 a month | Target |
 
-After 4 months, 2 to 3 monthly clients would mean roughly $2,200 to $3,300 a month. That is the realistic target. One-off films alone will not get you there.
+After 4 months, 3 to 4 monthly clients at $990 to $1,990 would mean roughly $3,000 to $6,000 a month. One-off films alone will not get you there. Closing Scent of Africa on any plan would change the whole picture.
 
 ---
 
 ## 7. Outreach strategy comparison
 
-### 7.1 What the research says (short)
+### 7.1 What the evidence says
 
-- **Average reply rates in 2026 are about 3 to 4%** across large vendor datasets. Good is 5 to 10%. Tightly targeted campaigns can reach 15%+. (Instantly, Saleshandy, Smartlead and others; methods differ.)
-- **Ask for interest, not time.** Gong's data says asking for interest ("Want me to send...?") books meetings about twice as often as asking for a call in a cold email.
-- **Follow-ups add real replies**, but more than about 3 follow-ups raises unsubscribes and spam complaints (Belkins). Lemlist and Instantly show replies still arriving at steps 2 to 4.
-- **Links in the first email hurt.** Most 2026 deliverability guides say zero or one link in the first message; no attachments, no images.
-- **Meta rewards different concepts, not more versions of the same photo.** That is the business case for selling "concepts", not "a film".
-- **AI ads:** polished AI is tolerated or liked by a large minority; uncanny or hidden AI hurts trust (section 4.4).
+**Your own data (most important):**
+- Positive replies came from a recent checkable event, a first name, a free first film and a yes/no question.
+- Critiquing Instagram numbers got silence. Three chasers got a "NO". Generic volume got "random generic requests".
+- Every engaged brand was a small founder-run niche perfume house.
+
+**External research:**
+- 2026 average cold email reply rates are about 3 to 4% across large vendor datasets; 5 to 10% is good.
+- Gong: asking for interest ("Want me to make one?") books about twice as many meetings as asking for time.
+- Belkins: the best reply rates came with 1 to 2 follow-ups; 4+ emails raise unsubscribes and spam complaints sharply.
+- Deliverability guides: zero or one link in the first email; no attachments or images.
+- Meta rewards genuinely different concepts, which supports selling monthly variety.
 
 ### 7.2 Scored comparison (1 = poor, 5 = strong)
 
 | # | Strategy | Relevance | Curiosity | Credibility | Stands out | Clarity | Personal | Reply chance | Deliverability | Scalable | Revenue fit | **Total /50** |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **Value-first mock-up** (a frame of *their* bottle) | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 3 | 2 | 4 | **43** |
-| 2 | **Film-concept email** (true detail + one-line film idea + one proof) | 5 | 4 | 4 | 5 | 4 | 5 | 4 | 4 | 3 | 4 | **42** |
-| 3 | **Paid-ads angle** (your Meta ads are stills; 3 video concepts) | 5 | 3 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 5 | **41** |
-| 4 | **Timely occasion** (Ramadan, Valentine's, launch date) | 5 | 3 | 3 | 3 | 5 | 3 | 4 | 5 | 4 | 4 | **39** |
-| 5 | **Agency partner** (white-label creative) | 4 | 3 | 3 | 4 | 4 | 3 | 3 | 4 | 4 | 5 | **37** |
-| 6 | Permission one-liner ("Mind if I send a 20-second idea?") | 3 | 4 | 2 | 2 | 4 | 2 | 4 | 5 | 5 | 3 | 34 |
-| 7 | Problem/solution ("your feed is all stills") | 4 | 2 | 2 | 2 | 4 | 3 | 2 | 4 | 4 | 3 | 30 |
-| 8 | Portfolio-led ("here's my work") | 3 | 2 | 3 | 2 | 4 | 1 | 2 | 3 | 5 | 3 | 28 |
-| 9 | Price-led ("$150 vs $1,000 agency") | 2 | 2 | 1 | 2 | 5 | 1 | 2 | 4 | 5 | 1 | 25 |
-| 10 | Free full ad up front | 3 | 3 | 2 | 2 | 4 | 2 | 3 | 3 | 1 | 1 | 24 |
+| 1 | **Event hook + free demo film + yes/no** (your winning style, with a budget check after the yes) | 5 | 4 | 4 | 4 | 5 | 5 | 5 | 4 | 3 | 4 | **43** |
+| 2 | **Value-first frame** (a still of *their* bottle, in a follow-up) | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 3 | 2 | 4 | **43** |
+| 3 | **Paid-ads angle** (your Meta ads are stills; video versions) | 5 | 3 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 5 | **41** |
+| 4 | **Timely occasion** (Ramadan, Valentine's, launch) | 5 | 3 | 3 | 3 | 5 | 3 | 4 | 5 | 4 | 4 | **39** |
+| 5 | **One-line mood or concept** (added to 1) | 4 | 4 | 4 | 5 | 4 | 5 | 4 | 4 | 3 | 3 | **40** |
+| 6 | **Agency partner** (white-label) | 4 | 3 | 3 | 4 | 4 | 3 | 3 | 4 | 4 | 5 | **37** |
+| 7 | KISS ("A free ad for {Brand}", no event) | 3 | 3 | 2 | 2 | 5 | 2 | 3 | 4 | 5 | 3 | 32 |
+| 8 | Portfolio-led ("here's our work", 3 to 4 links) | 3 | 2 | 3 | 2 | 3 | 1 | 2 | 2 | 5 | 3 | 26 |
+| 9 | Instagram-numbers critique ("posts average 12 likes") | 2 | 2 | 1 | 2 | 4 | 3 | 1 | 4 | 3 | 2 | 24 |
+| 10 | Price-led ("from $30") | 2 | 2 | 1 | 2 | 5 | 1 | 2 | 4 | 5 | 1 | 25 |
 | 11 | Revenue math ("$7,000 a year you're missing") | 2 | 3 | 1 | 2 | 3 | 3 | 1 | 4 | 3 | 2 | 24 |
 
 ### 7.3 Decision
 
-- **Email 1 = strategy 2 + 4:** a true detail, a one-line film idea, one proof link, the occasion if it is real, and an interest question.
-- **Email 2 for your top 30% = strategy 1:** a still frame of their own bottle in your concept. It is the strongest move you have, but it takes about 15 minutes each, so ration it.
-- **Variant for brands running Meta ads = strategy 3.**
-- **Separate track = strategy 5** (agencies).
-- **Retire 7 to 11.** Price-led, free-full-ad and revenue-math emails were all tried and they attract the wrong buyer or insult the right one. The "$7,000 a year" math is a made-up number presented as analysis.
+- **Email 1 = strategy 1** (+ 4 when the occasion is real). Test **strategy 5** as a 50/50 split against your current "no concept" rule.
+- **Follow-up for top-tier prospects = strategy 2.**
+- **Variant for brands running static Meta ads = strategy 3.**
+- **Separate track = strategy 6.**
+- **Retire 7 to 11.** KISS without an event got 0 of 18 in your split; the rest were tried and failed or insulted.
 
 ---
 
@@ -333,60 +354,66 @@ After 4 months, 2 to 3 monthly clients would mean roughly $2,200 to $3,300 a mon
 
 ### 8.1 Copy-ready template
 
-> **Subject:** {Product} film idea
+> **Subject:** a film for {Product}
 >
 > Hi {First name},
 >
-> {Product} already reads like a scene: {one true sensory detail from their own notes or story}.
+> Congratulations on {recent, specific, checkable event: the launch of X, the award, the fair}.
 >
-> Here's how I'd film it: {open on X}, {move to Y}, then the bottle {final image}.
+> I'm Ali. With my small team at QZI Labs I make short ad films for independent fragrance brands from the bottle photos they already have: no shoot, nothing to ship. The footage is made with AI; we direct, edit and score every film by hand and keep the bottle exact.
 >
-> I make short ad films for fragrance brands from the bottle photos you already have: no shoot, nothing to ship. The footage is made with AI; I direct, edit and score it by hand and keep your bottle accurate. One I made for a New York fragrance client: qzilabs.com/fragrance
+> I'd like to make a 15-second film of {Product} for you, free, as a demo of our work. It's yours to keep and post.
 >
-> {Optional, only if true: If {occasion} is on your list, there's still time to have it running by mid-January.}
+> {TEST ARM ONLY, one mood line: For {Product} I picture {smoke lifting past the gold cap in low evening light}.}
 >
-> Want me to send a 5-second test of {Product} made from your existing photos? No charge, no obligation.
+> Our recent work, including The Beast for Maison Yusif (2026 Fragrance Brand of the Year, Ghana Beauty Awards): qzilabs.com/fragrance
 >
+> Shall I make it? A simple yes is enough.
+>
+> Warmly,
 > Ali Sajid
 > QZI Labs, {street address}, {city}, Pakistan
-> Not relevant? Reply "no" and I won't email again.
+> Not for you? Reply "no" and I won't write again.
 
-Length: about 115 words in the body without the optional timing line, about 130 with it. If a concept line runs long, cut the timing line rather than the concept. Plain text. One link. No attachment, no image, no tracking pixel.
+About 105 words in the body without the mood line. Plain text. One link, on your own domain. No attachments, images or tracking.
 
 ### 8.2 Filled example (fictional brand, for illustration only)
 
-> **Subject:** Low Tide film idea
+> **Subject:** a film for Low Tide
 >
 > Hi Clara,
 >
-> Low Tide already reads like a scene: wet stone, sea salt and a little fig leaf.
+> Congratulations on launching Low Tide last week, and on the Esxence shortlist.
 >
-> Here's how I'd film it: a wave pulling back over dark pebbles, salt spray drifting through low sun, then the bottle on wet stone as the light comes up.
+> I'm Ali. With my small team at QZI Labs I make short ad films for independent fragrance brands from the bottle photos they already have: no shoot, nothing to ship. The footage is made with AI; we direct, edit and score every film by hand and keep the bottle exact.
 >
-> I make short ad films for fragrance brands from the bottle photos you already have: no shoot, nothing to ship. The footage is made with AI; I direct, edit and score it by hand and keep your bottle accurate. One I made for a New York fragrance client: qzilabs.com/fragrance
+> I'd like to make a 15-second film of Low Tide for you, free, as a demo of our work. It's yours to keep and post.
 >
-> If Valentine's is on your list, there's still time to have it running by mid-January.
+> For Low Tide I picture a wave pulling back over dark pebbles and the bottle on wet stone as the light comes up.
 >
-> Want me to send a 5-second test of Low Tide made from your existing photos? No charge, no obligation.
+> Our recent work, including The Beast for Maison Yusif (2026 Fragrance Brand of the Year, Ghana Beauty Awards): qzilabs.com/fragrance
 >
+> Shall I make it? A simple yes is enough.
+>
+> Warmly,
 > Ali Sajid
 > QZI Labs, {street address}, Islamabad, Pakistan
-> Not relevant? Reply "no" and I won't email again.
+> Not for you? Reply "no" and I won't write again.
 
-**Before this can be sent, 3 things must be true:** the page `qzilabs.com/fragrance` (or your chosen domain) exists; you have Kierin NYC's permission to call it "a New York fragrance client" or to name them; your city and address are decided and real (your files say both Islamabad and Lahore).
+**Before sending, these must be true:** the page on your own domain exists; you have Maison Yusif's OK to use the award line; one city and a real postal address are decided (your files say both Islamabad and Lahore); the event in line 1 is real and recent.
 
 ### 8.3 Stress test: six skeptical readers
 
-| Reader | First reaction | Risk | What the email does about it |
+| Reader | First reaction | Risk | What the email does |
 |---|---|---|---|
-| Busy perfume brand owner | "Another video pitch." | Deleted after line 1 | Line 1 is about *their* product in their own sensory words, not about you |
-| Marketing manager | "Is this person reliable?" | Ignored as freelancer noise | Clear method, real address, one client proof, a 48-hour test they control |
-| Small founder | "I can't afford agencies." | Assumes it's expensive | "No shoot, nothing to ship" signals lower cost without leading with price; price arrives in email 3 |
-| Inbox flooded with sales emails | "Is this a mass email?" | Spam button | The concept line could not be sent to anyone else. No link soup, no Fiverr, one question |
-| AI skeptic | "AI ads look fake." | Spam complaint if they feel tricked | AI is stated plainly, with the human role and an accuracy promise; the free test lets them judge on their own bottle |
-| Has an agency already | "We're covered." | Silent no | Nothing says "replace your agency". A 5-second test is small enough to try on the side; variant B and the agency track speak to this directly |
+| Busy perfume brand owner | "Another pitch." | Deleted after line 1 | Line 1 is their own recent news, by name |
+| Marketing manager | "Is this reliable?" | Ignored as freelancer noise | Team, method, real address, an award-winning client, one link |
+| Small founder | "I can't afford this." | Silent | Free demo, no obligation; no price to react to |
+| Inbox full of sales emails | "Mass email?" | Spam button | Event + product + first name can't be merged; one link; polite exit |
+| AI skeptic | "AI looks fake." | Spam if tricked | AI stated plainly with the human role and an accuracy promise; they judge on their own bottle |
+| Already has an agency | "We're covered." | Silent no | A free 15-second film sits beside an agency; nothing says "replace" |
 
-What I cut after the stress test: compliments with no point ("pure storytelling"), any number about their followers or sales (feels like surveillance and invites argument), "4K" and "every aspect ratio" in email 1 (feature noise), the Fiverr link, WhatsApp, the second and third portfolio links, and all mention of ad management.
+**Cut after the test:** Instagram numbers, Meta ads, WhatsApp, Fiverr, extra links, "price card" lines, "4K", "every aspect ratio", "trending music", performance promises.
 
 ---
 
@@ -394,17 +421,17 @@ What I cut after the stress test: compliments with no point ("pure storytelling"
 
 | Part | Text | Why it is there |
 |---|---|---|
-| Subject | "{Product} film idea" | Their product name is the most relevant word you can put there. "Idea" promises something for them, not a pitch. Short, lowercase-style subjects look like a personal note. No price, no "free", no "AI" |
-| Greeting | "Hi {First name}," | A named person answers; "Hi team" goes to a shared inbox that nobody owns |
-| Line 1 | "{Product} already reads like a scene: {detail}." | Proves you looked at *their* product, uses their own sensory language, and sets up why video fits. It is about them, not you |
-| Line 2 | "Here's how I'd film it: ..." | This is the real proof of skill. It shows the actual service (turning notes into images) in 25 words. It is also impossible to fake with a mail merge |
-| Line 3 | "I make short ad films for fragrance brands ... no shoot, nothing to ship." | Who you are and the core benefit, in buyer terms. "Nothing to ship" removes the biggest practical barrier |
-| Line 4 | "The footage is made with AI; I direct, edit and score it by hand and keep your bottle accurate." | Honest about method before they ask. Answers the two real fears (fake-looking, inaccurate bottle) in one line |
-| Proof | "One I made for a New York fragrance client: {link}" | One real, paid client film on your own domain. One link only |
-| Timing (optional) | "If {occasion} is on your list..." | Gives a reason to act now. Only use it when the occasion fits their brand and the date is real |
-| Ask | "Want me to send a 5-second test of {Product} made from your existing photos? No charge, no obligation." | An interest question answerable with "yes". The test answers "will it look like my bottle" on their own product. Costs you time only if they reply |
-| Signature | Real name, business, street address | Real identity builds trust and the US requires a postal address in commercial email |
-| Opt-out | "Not relevant? Reply 'no' and I won't email again." | Required by law in most of your markets. A polite exit lowers spam-button presses |
+| Subject | "a film for {Product}" | Their product name is the most relevant word possible. Lowercase and short reads like a personal note. No "free", no price, no "AI" |
+| Greeting | "Hi {First name}," | Your data: a first name beats "team" |
+| Line 1 | "Congratulations on {event}." | Your data: a recent, checkable event is the strongest hook. It proves you looked, and it is about them |
+| Who | "I'm Ali. With my small team at QZI Labs I make short ad films ... no shoot, nothing to ship." | Who you are and the core benefit in buyer terms. "Small team" is true and signals capacity |
+| Method | "The footage is made with AI; we direct, edit and score every film by hand and keep the bottle exact." | Honest before they ask. Answers the two real fears (fake-looking, wrong bottle) |
+| Offer | "I'd like to make a 15-second film of {Product} for you, free, as a demo... yours to keep and post." | Your strongest reply driver. "Demo" frames it as a sample, not a free campaign. Avoids the "free + price card" confusion Sara pointed out |
+| Mood line (test) | "For {Product} I picture ..." | Shows taste in one line. Your warmest reply came with one. Tested against no line |
+| Proof | "Our recent work, including The Beast for Maison Yusif (award): link" | A named client with a checkable award is your best credibility. One link only |
+| Ask | "Shall I make it? A simple yes is enough." | Interest question with a one-word answer. Your data and Gong's agree |
+| Sign-off | "Warmly, Ali Sajid, QZI Labs, address" | Real identity. A postal address is required in the US |
+| Opt-out | "Not for you? Reply 'no' and I won't write again." | Required in your main markets. People who would have pressed "spam" reply "no" instead |
 
 ---
 
@@ -412,151 +439,141 @@ What I cut after the stress test: compliments with no point ("pure storytelling"
 
 ### Version A: Gulf or Arabian house, to a marketing manager, Ramadan timing
 
-> **Subject:** {Product} for Ramadan ads
+> **Subject:** {Product} for Ramadan
 >
 > Hi {First name},
 >
-> {Product} is built on {oud / bakhoor detail from their page}. Smoke is the one thing a photograph can't show; it only reads when it moves.
+> {Product} is built on {oud / bakhoor detail from their page}, and smoke is the one thing a photograph can't show.
 >
-> For Ramadan I'd film it like this: {embers lifting off a burner at dusk, smoke curling past the bottle, the gold cap catching the last light}.
+> I'm Ali. With my small team at QZI Labs I make short ad films for fragrance houses from your existing bottle photos: no shoot, nothing to ship, first cut in 5 working days, in 9:16, 4:5 and 1:1. The footage is made with AI and finished by hand, with the bottle kept exact.
 >
-> I make short ad films for fragrance houses from your existing bottle photos. No shoot and nothing to ship. The first cut arrives in 5 working days, in 9:16, 4:5 and 1:1. The footage is made with AI and finished by hand, with the bottle kept accurate. Example: qzilabs.com/fragrance
+> I'd like to make a 15-second Ramadan film of {Product} for you, free, as a demo. If you like it, there's still time to run it from the first week of Ramadan.
 >
-> I'm based in Pakistan, one hour ahead of the UAE, so we work the same hours.
+> We're in Pakistan, one hour ahead of the UAE, so we work your hours. Recent work: qzilabs.com/fragrance
 >
-> Should I send a 5-second test of {Product} from your current photos?
+> Shall I make it? A simple yes is enough.
 >
-> Ali Sajid
-> QZI Labs, {street address}, {city}, Pakistan
-> Not relevant? Reply "no" and I won't email again.
+> Warmly,
+> Ali Sajid, QZI Labs, {street address}, {city}, Pakistan
+> Not for you? Reply "no" and I won't write again.
 
-**Use when:** oud, bakhoor or attar products; Gulf market; mid-size house with a marketing contact. Send in December and the first half of January.
+**Use:** December and the first half of January; oud, bakhoor, attar houses with a marketing contact.
 
-### Version B: brand already running static ads (seen in Meta Ad Library), to the founder or growth lead
+### Version B: brand already running static Meta ads, to the founder or growth lead
 
 > **Subject:** video versions of your {Product} ads
 >
 > Hi {First name},
 >
-> I looked at {Brand}'s ads in Meta's Ad Library. The ones running now are still images of {Product}.
+> I looked at {Brand}'s ads in Meta's Ad Library; the ones running now are still images of {Product}.
 >
-> Meta's current system treats near-identical ads as one, so a few genuinely different concepts usually give it more to work with than more versions of the same photo. Three I'd test for {Product}:
-> 1. {concept 1, one line}
-> 2. {concept 2, one line}
-> 3. {concept 3, one line}
+> Meta's current system treats near-identical ads as one, so a few genuinely different video concepts usually give it more to work with than more versions of the same photo.
 >
-> I make these from your existing bottle photos, so there's no shoot. The footage is made with AI and finished by hand, with the bottle kept accurate. Example: qzilabs.com/fragrance
+> I'm Ali. With my small team at QZI Labs I make short product films from the photos you already have, no shoot. The footage is made with AI and finished by hand, with the bottle kept exact. Recent work: qzilabs.com/fragrance
 >
-> Want a 5-second test of the first one?
+> I'd like to make the first one free, so you can test it against your current ads. Shall I?
 >
-> Ali Sajid
-> QZI Labs, {street address}, {city}, Pakistan
-> Not relevant? Reply "no" and I won't email again.
+> Warmly,
+> Ali Sajid, QZI Labs, {street address}, {city}, Pakistan
+> Not for you? Reply "no" and I won't write again.
 
-**Use when:** the Ad Library shows active ads that are all still images. Check the ads on the day you send; never describe ads you have not seen.
+**Use:** only after checking their live ads on the day you send. Never describe ads you haven't seen.
 
 ### Version C: agency or freelance media buyer (partner pitch)
 
-> **Subject:** fragrance video for your clients' ads
+> **Subject:** product films for your clients' ads
 >
 > Hi {First name},
 >
 > I saw you run paid social for {beauty / fragrance} brands, including {client or case study named on their site}.
 >
-> With Meta rewarding genuinely different concepts, fresh creative is often the bottleneck. I make short product films from the photos a brand already has: no shoot, 5 working days, every ad format. The footage is made with AI and finished by hand, with the product kept accurate.
+> With Meta rewarding genuinely different concepts, fresh creative is often the bottleneck. My small team and I make short product films from the photos a brand already has: no shoot, 3 to 5 working days, every ad format, white-label. The footage is made with AI and finished by hand.
 >
-> I work white-label, so the work goes out under your name. The first concept for one client is $200, so you can judge it on real numbers before committing to more.
+> I'll make the first film for one of your clients free. After that it's $199 per 15-second film at 4 or more a month.
 >
-> Example: qzilabs.com/fragrance
+> Recent work: qzilabs.com/fragrance. Worth a test on one client?
 >
-> Worth a test on one client?
->
-> Ali Sajid
-> QZI Labs, {street address}, {city}, Pakistan
-> Not relevant? Reply "no" and I won't email again.
+> Warmly,
+> Ali Sajid, QZI Labs, {street address}, {city}, Pakistan
+> Not for you? Reply "no" and I won't write again.
 
-**Use when:** agencies that list beauty, fragrance or DTC ecommerce clients. Price is in email 1 here on purpose: agencies buy on unit cost and margin.
+**Use:** agencies listing beauty, fragrance or DTC clients. A price is shown here on purpose: agencies buy on unit cost.
 
-### Bonus: re-opening a warm thread (past repliers only)
+### Bonus: re-opening a warm thread (send by hand, one at a time)
 
 > Hi {First name},
 >
-> Valentine's and spring launches are close, so I wanted to pick this back up. You mentioned {what they said, e.g. a weekly cadence} in September.
+> {Their product} is still on my mind since {what happened: you said yes / I sent the film}. With Valentine's and {Ramadan / spring launches} coming, would {2 or 3} films for February be useful?
 >
-> Would {2 or 4} short films for February be useful? I can send a concept for {Product} this week, and the price is fixed: $250 per film, or $650 for three different concepts.
+> A launch film is $299, or the Presence plan at $990 covers a full month of films and posts. Happy to send a plan for {Product} this week.
 >
+> Warmly,
 > Ali
 
-Send this to Kierin NYC, Lord of the Beards, Wild Self, Artei Phire and anyone else who replied with interest, one at a time, each edited by hand. This is the highest-value email you will send this month.
+Edit per lead: Puzzle Parfum, ONE Fragrance House, Spiritum Paris, Universal Soul, Montevela, Audela, Elyon Dubai, Kierin NYC, Lord of the Beards. This is the highest-value email you will send this month.
 
 ---
 
 ## 11. Follow-up sequence
 
-**Timing:** Day 0, Day 3, Day 8, Day 15 (working days). Each follow-up is a reply in the same thread, so "Re:" in the subject is genuine. Stop the moment anyone replies, bounces or opts out.
+**Rule:** each follow-up is a reply in the same thread (so "Re:" is genuine), adds something new, is under 80 words, and stops the moment anyone replies, bounces or says no.
 
-**Why only 4 emails:** follow-ups bring a large share of all replies, but data from Belkins shows sequences of 4+ emails sharply raise unsubscribes and spam complaints. Send email 4 only while your "no" and complaint signals stay near zero; otherwise stop at email 3.
+| Tier | Emails | Days |
+|---|---|---|
+| Tier B (most leads) | Email 1, Email 2 | 0, 4 |
+| Tier A (top ~30%) | Emails 1 to 4 | 0, 4, 11, 20 |
 
-### Email 2, Day 3 (new value)
+Why so few: your own data (3 chasers ended in "NO") and Belkins' data (best replies at 1 to 2 follow-ups; 4+ emails raise complaints) agree.
 
-**Top 30% (Tier A): the mock-up**
-> Hi {First name},
+### Email 2, Day 4 (new value)
+
+**Tier A: a frame of their bottle**
+> Hi {First name}, I mocked up the opening frame for {Product} from the photo on your site, so you can judge it on your own bottle: qzilabs.com/c/{code}
 >
-> I went ahead and mocked up the opening frame for {Product}, made from the photo on your product page, so you can judge it on your own bottle: qzilabs.com/c/{code}
->
-> It's a rough concept for you only, not for publication. If you'd like to see it moving, I'll send a 5-second version.
+> It's a private concept for you, not for publication. Say yes and I'll make the 15-second film, free.
 >
 > Ali
 
-**Everyone else: answer the main fear**
-> Hi {First name},
+**Tier B: a new film**
+> Hi {First name}, one more piece of work in case it's closer to {Brand}'s style: {film name} for {client}: qzilabs.com/fragrance#{film}
 >
-> The first thing brands ask me is whether it will look like their real bottle. Fair question with AI.
->
-> My rule: the label, cap and glass have to match your bottle in every shot, and accuracy fixes never count as revisions. If anything drifts, I fix it before you pay the balance.
->
-> Happy to prove it on {Product} with a 5-second test.
+> The free 15-second film of {Product} still stands. Shall I make it?
 >
 > Ali
 
-### Email 3, Day 8 (different angle: how it works and the price)
-> Hi {First name},
+### Email 3, Day 11 (Tier A only; different angle: how it works)
+> Hi {First name}, in case {occasion / your next launch} is close, here's how simple it is:
+> 1. You say yes (photos on your site are usually enough).
+> 2. We send the film in 3 to 5 working days.
+> 3. You post it if you like it, with a small credit to us.
 >
-> One practical note in case {occasion / your next launch} is coming up. Here's how it works:
->
-> 1. You send 3 to 6 product photos.
-> 2. Within 48 hours I send the concept and a 5-second test.
-> 3. Within 5 working days you get the finished 15-second film and a 6-second cutdown, in 9:16, 4:5 and 1:1.
->
-> A pilot film is $250, fixed. Want to try it on {Product}?
+> Shall I make one for {Product}?
 >
 > Ali
 
-The price appears here on purpose. By email 3 the remaining question for many readers is "is this expensive or suspiciously cheap?" A fixed price with a clear scope answers it and filters out people who cannot pay.
-
-### Email 4, Day 15 (close the loop)
-> Hi {First name},
->
-> I'll leave it here so I'm not filling your inbox. If video at {Brand} sits with someone else, I'd be grateful for their name. Otherwise the work is at qzilabs.com/fragrance whenever it's useful.
+### Email 4, Day 20 (Tier A only; close the loop)
+> Hi {First name}, I'll leave it here so I'm not filling your inbox. If video at {Brand} sits with someone else, I'd be grateful for their name. Our work stays at qzilabs.com/fragrance.
 >
 > Ali
 
 ### After the sequence
-- No more emails to that person for at least 6 months, unless they launch something new and you have a genuinely new reason.
-- Anyone who says no, unsubscribe or stop: add to the suppression list for every inbox, permanently, within 2 days.
+- No more emails for at least 90 days, and only with a real new reason (a new launch).
+- Anyone who says no or stop goes on the shared suppression list within 2 days, forever.
 
-### When they reply: the playbook
+### 11.5 When they reply: the playbook (draft only; Ali sends)
 
 | They say | You do (within 4 working hours) |
 |---|---|
-| "Yes, send the test" | Ask for 3 to 6 photos (or use their site photos). Deliver the 5-second test in 48 hours. Then offer the pilot with a payment link |
-| "How much?" | Answer in the first line: "A pilot film is $250: 15s + 6s cutdown, three formats, 5 working days." Then one next step. No discount |
-| "Is it AI?" | "Yes, the footage is AI-generated from your photos. I direct, edit, score and check every frame for bottle accuracy. Judge the 5-second test; if it looks like AI, it has failed." |
-| "Where are you based?" | Straight answer, first line: "{City}, Pakistan. I work with brands in the US, UK and Gulf, invoices through Payoneer / Wise / PayPal." |
-| "Send more examples" | Send 1 or 2 films closest to their style, on your site, and repeat the test offer |
-| "We have an agency" | "Makes sense. I can sit alongside them for fast cutdowns and new concepts between shoots. A test costs you nothing." |
-| "Not now" | "Understood. Is there a launch coming that I should time it around?" Note the date; contact again then |
-| "No" / "Unsubscribe" | One-line thank you, suppress everywhere, never contact again |
+| **"Yes"** | "Great, I'll make it. Two quick things so I build the right film: 1) which product and any mood you'd like; 2) if you like the result, would a launch film ($299) or a monthly plan (from $990) be realistic in the next 2 to 3 months? Either answer is fine; it helps me plan the team's time. In return for the free film, could you share the post's 7-day numbers with us?" |
+| "Yes, but no budget" | Make it only if the brand is a strong portfolio name; otherwise offer a 5 to 10s snippet instead |
+| **Film delivered** | Deliver on the promised day, with one specific paid proposal and a date. Ask for a one-line testimonial if they like it |
+| "How much?" | First line: "Single films from $119, a launch film is $299, monthly plans start at $990." Full card on request. No discount |
+| "What does free mean?" | "One 15-second film, free, yours to keep and post, as a demo. Anything after that is paid, at the prices above." |
+| "Is it AI?" | "Yes. The footage is AI-generated from your photos; we direct, edit, score and check every frame for bottle accuracy. Judge the demo; if it looks fake, it has failed." |
+| "Where are you based?" | First line: "{City}, Pakistan. We work with brands in the US, UK, Europe, the Gulf and Africa, invoiced through Payoneer / Wise / PayPal." |
+| "We make our own AI video" / "We have an agency" | "Makes sense. We can sit alongside for quick launch films between bigger projects. The demo costs you nothing." Then stop |
+| "Not now" / "Keep on file" | "Understood. Is there a launch I should time it around?" Note the date; contact again then, once |
+| "No" / "Stop" / "We don't use AI" | One-line thank you. Suppress everywhere. Never argue |
 
 ---
 
@@ -564,53 +581,54 @@ The price appears here on purpose. By email 3 the remaining question for many re
 
 ### 12.1 What to research (6 minutes per prospect)
 
-| Field | Where | Time | Keep it if... |
+| Field | Where | Time | Keep if... |
 |---|---|---|---|
-| Named person | About page, Instagram bio, LinkedIn | 1 min | It's the founder or someone in marketing |
-| Hero or newest product + one sensory detail | Product page notes, launch post | 1.5 min | It's concrete (an ingredient, a place, an image) |
-| Video state | Last 9 Instagram posts; Meta Ad Library | 1 min | Mostly stills, or ads that are all stills |
-| Why now | Launch date, gift set, season, new stockist | 0.5 min | It's real and dated |
-| **Concept line** | Your head | 2 min | You can picture the first shot |
+| First name of the decision-maker | About page, Instagram bio, LinkedIn, press | 1 min | Founder or marketing |
+| **Recent checkable event** | News, Instagram, launch page, fair or award lists | 2 min | Dated, in the last ~60 days |
+| Hero or newest product + one sensory detail | Product page notes | 1 min | Concrete (ingredient, place, image) |
+| Budget signal | Meta Ad Library, price per bottle, stockists | 1 min | Running ads, or bottles $60+ |
+| Mood line (test arm only) | Your head | 1 min | You can picture the first shot |
 
-If you can't find a named person **and** a concrete product detail in 6 minutes, skip the brand. Don't force a weak one.
+No first name **and** no recent event in 6 minutes? Skip the brand.
 
-### 12.2 What is unique vs standard in each email
+### 12.2 Unique vs standard
 
-- **Unique:** subject product name, greeting name, line 1 (detail), line 2 (concept), the timing line.
-- **Standard:** who you are, method, proof link, the ask, signature, opt-out.
+- **Unique:** subject product, first name, the event line, the mood line (test arm).
+- **Standard:** who you are, method, the free demo, proof link, the ask, signature, opt-out.
 
-### 12.3 The concept line formula
+### 12.3 Mood line formula (test arm only; one line, never a script)
 
-**Open on** an ingredient or place from their notes **then** one movement or change **then** the bottle and a mood word.
+**I picture** {an ingredient or place from their notes} + {one movement} + {the bottle}.
 
-| Scent family | Example concept line |
+| Scent family | Example |
 |---|---|
-| Gourmand (coffee, caramel) | Espresso crema settling in slow motion, a ribbon of caramel folding over itself, then the bottle in warm steam |
-| Oud / bakhoor | Embers lifting off a burner at dusk, smoke curling past the bottle, the cap catching the last light |
-| Citrus / aquatic | A wave pulling back over dark pebbles, salt spray in low sun, the bottle on wet stone as the light comes up |
-| Floral | Petals opening in time-lapse, a single drop rolling along a stem, then the bottle in soft morning haze |
-| Woody / smoky | Fog moving through pines, a match flaring, the bottle resting on charred cedar |
+| Gourmand | espresso crema settling slowly and the bottle in warm steam |
+| Oud / bakhoor | smoke lifting past the gold cap in low evening light |
+| Citrus / aquatic | a wave pulling back over dark pebbles and the bottle on wet stone |
+| Floral | petals opening at dawn and a single drop running down the glass |
+| Woody / smoky | fog moving through pines and the bottle on charred cedar |
 
 ### 12.4 Good vs bad, from your own history
 
-| Bad (your past emails) | Why it fails | Better |
+| Bad | Why | Better |
 |---|---|---|
-| "A great product and a well-known product are two different things." | Sent 59 times. Generic, slightly condescending | Cut it. Use the concept line |
-| "A house born from the union of tradition and innovation..." | Their own About page, reworded back to them | A detail from a specific product's notes |
-| "A house that 289,000 people follow deserves film work that matches the bottle." | Follower counts feel like surveillance; a giant house doesn't need you | Don't target them |
-| "That's about $7,000 a year you're not getting right now." | Made-up math, presented as fact | No numbers you can't back up |
-| "All 12 recent posts are still photos, getting 2 to 13 likes." | Points at their weakness in public numbers; feels insulting | "Your ads are still images" (only when relevant, and framed as opportunity) |
-| Good, keep: "Oud and bakhoor are smoke, and smoke is the one thing a photograph cannot show." | True, specific, explains why video | Keep using it for oud houses |
+| "You have 5,300 followers, but posts average 12 likes (0.2% engagement)." | Reads as criticism; your data: silence (Whif) | Their recent event |
+| "A great product and a well-known product are two different things." | Sent 59 times; generic | Cut |
+| "A house born from the union of tradition and innovation..." | Their About page reworded back to them | A dated event or a product note |
+| "That's about $7,000 a year you're not getting." | Made-up number | Never invent numbers |
+| "It's free ... We can also share our price card." | Read as a contradiction (Sara) | "Free, as a demo"; price only on request |
+| Good: "Spiritum ... L'Eau Spiritum, right in time for a launch" | Upcoming launch, specific, timely | Keep |
+| Good: "Oud and bakhoor are smoke ..." | True, specific | Keep for oud houses |
 
-**Quality test before sending:** could this exact line 1 and line 2 be sent to another brand by changing the name? If yes, rewrite it.
+**Test before sending:** could line 1 be sent to another brand by changing the name? If yes, rewrite.
 
 ### 12.5 Tiering
 
-- **Tier A (top ~30%):** running Meta ads + a recent or upcoming launch + named person. Gets the mock-up in email 2.
-- **Tier B:** fits the profile but missing one signal. Standard sequence.
-- **Not contacted:** fails 2+ signals, or in a "drop" group.
+- **Tier A:** recent event + budget signal + first name. Gets the frame mock-up and up to 4 emails.
+- **Tier B:** fits but is missing one signal. 2 emails.
+- **Skip:** fails 2 or more signals, or is in a "pause" or "drop" group.
 
-The new tracker (`QZI-tracker-v3.csv`) has columns for all of this.
+Use `QZI-tracker-v3.csv` (columns for event, tier, test arm, free film, budget answer, 7-day stats, paid outcome).
 
 ---
 
@@ -618,101 +636,118 @@ The new tracker (`QZI-tracker-v3.csv`) has columns for all of this.
 
 ### 13.1 What the prospect sees, and when
 
-| Stage | What they see | How |
+| Stage | What | How |
 |---|---|---|
-| Email 1 | One page with 3 films at most | One plain link to your own domain |
-| Email 2 (Tier A) | A still frame of **their** bottle in your concept | Unlisted page or image on your domain |
-| After a reply | A 5-second moving test of their bottle | Unlisted page, or a small file in the reply (it's now a conversation) |
-| Pilot | Full delivery | Download link (WeTransfer, Drive, Frame.io), never a cold-email attachment |
+| Email 1 | One page, 3 films max | One plain link to your own domain |
+| Email 2 (Tier A) | A still of **their** bottle in your concept | Private page on your domain |
+| After a yes | Their free 15-second film | Private page or download link |
+| Paid work | Full delivery | Download link (WeTransfer, Frame.io, Drive is fine here) |
 
-### 13.2 The one page: `qzilabs.com/fragrance`
+### 13.2 The one page: `qzilabs.com/fragrance` (or your chosen domain)
 
 - Headline: *Product films for fragrance brands, made from your bottle photos.*
-- **Film 1: Café Kiss**, labelled as client work (named only with Kierin's permission), with the line "made from {N} product photos" and **those photos shown next to the film.** "These photos went in, this film came out" is your single strongest proof against "it won't look like my bottle".
-- **Film 2:** a dark or oud mood (the beard oil film can go on a grooming page instead).
-- **Film 3:** a fresh or floral mood. Label spec work as "concept" and fictional brands as fictional.
-- How it works, in 3 steps. The price book. A photo of you, your real name, your city. A contact email.
-- Mobile first: vertical videos, muted autoplay loop of the first 6 seconds, tap for sound. Test it on a phone over mobile data.
-- Build it on Carrd, Framer or similar in a day. The page matters more than the tool.
+- **Film 1: The Beast, Maison Yusif**, with "2026 Fragrance Brand of the Year, Ghana Beauty Awards" (with their OK).
+- **Film 2: Café Kiss, Kierin NYC** (with their OK), showing **the product photos you received next to the film**. "These photos went in, this film came out" is your strongest answer to "will it look like my bottle?"
+- **Film 3:** a fresh or floral mood (or the Puzzle Parfum film, with their permission).
+- How it works in 3 steps; "single films from $119, launch film $299, monthly from $990"; a photo of you and your team, your real name and city; an email address.
+- Mobile first: vertical, muted autoplay of the first 6 seconds, tap for sound. Test on a phone over mobile data.
+- Carrd or Framer is enough. Build it in a day.
 
 ### 13.3 Assets: keep, fix, remove
 
 | Asset | Status | Action |
 |---|---|---|
-| Café Kiss (Kierin NYC) | Real client | Ask Kierin for permission to name them and for a one-line quote |
-| Oud Epiphany beard oil (Lord of the Beards) | Real client | Same request; use on a grooming page |
-| The Beast / The Apex (Maison Yusif) | Unclear approval | Confirm in writing before showing or naming |
-| Mandarin & Sea Salt (Lonéz) | Candle; status unclear | Remove from the fragrance page |
-| Velara | Fictional brand, your concept | OK as "concept, fictional brand" |
-| Erba Pura | Real brand's product, no permission, quality issues | Remove from anything public |
-| Car commercial, Portfolio video-4 | Off-category, watermark issue | Remove |
+| The Beast, El Patrón, Bad Influence, Reborn, The Apex (Maison Yusif) | Client, live on their Instagram | Lead with The Beast; ask to quote the award on your site |
+| Café Kiss (Kierin NYC) | Client | Ask permission to name them, plus a one-line quote |
+| Oud Epiphany (Lord of the Beards) | Client | Grooming page |
+| Puzzle Parfum film, Universal Soul, Spiritum demos | Free demos | Show only with written permission |
+| Atlas Original, Vanille | Client status unclear in the files | Confirm before naming anyone |
+| Bennett Winch MARINE and other non-fragrance spec films | Spec on another brand's product | Private only, unless the brand agrees |
+| Velara | Fictional brand | OK, labelled "concept" |
+| Erba Pura, car commercial, Portfolio video-4 | Permission or quality problems | Remove |
 
 ### 13.4 The 69 MB file, and video in email generally
 
-- **Never attach it.** Gmail's limit is 25 MB, and any attachment in a cold email raises spam risk and looks pushy.
-- **Stop using Drive links.** They show permission screens, get blocked on some company networks, look amateur, and give you no idea whether anyone watched.
-- **Stop using the Fiverr link in cold email.** It tells a brand you are a marketplace seller. Keep Fiverr as a separate inbound channel.
+- **Never attach video to a cold email.** Gmail's limit is 25 MB, and attachments raise spam risk.
+- **Replace Drive and Instagram links in cold emails with one link to your own page.** Drive shows permission screens and is blocked on some company networks. Instagram links send people away to a feed of other content. Both are fine after a reply.
 - Compress for the web (a 15s vertical film should be about 6 to 10 MB):
 
 ```bash
 ffmpeg -i "Portfolio Video-2.mp4" -vf "scale=1080:-2" -c:v libx264 -preset slow -crf 26 -movflags +faststart -c:a aac -b:a 128k velara-web.mp4
 ```
 
-- Or host on Vimeo or YouTube (unlisted) and embed on your page.
-
 ### 13.5 Measuring it
 
-- Use simple page analytics (Plausible, Cloudflare Web Analytics) for overall page views.
-- Don't put per-person tracking codes or tracking pixels in cold emails. They hurt deliverability, and open tracking is unreliable anyway because Apple Mail pre-loads images.
+- Simple page analytics (Plausible, Cloudflare Web Analytics) for overall views.
+- No per-person tracking links or pixels in cold emails. Open tracking is unreliable anyway, because Apple Mail pre-loads images.
 
 ---
 
 ## 14. Sending and deliverability system
 
-### 14.1 Setup checklist (do in order; no cold sending until step 9 passes)
+### 14.1 Setup checklist (in order; no new cold email until step 9 passes)
 
-1. **Retire the extra Gmail accounts** (qzilabs4u, qziwebdevelopers, alibilaldua) for outreach. Keep alisajidd565 only for existing client threads.
-2. **Buy a domain** for your site and client email (for example qzilabs.com, if available). For cold email, a second, similar domain that forwards to the main site protects the main one (for example qzilabsstudio.com). Only you can decide the names.
-3. **Mailbox on that domain** (Google Workspace or Zoho), in your real name: ali@...
-4. **SPF** record from your mail provider.
-5. **DKIM** turned on (2048-bit).
-6. **DMARC** record: `v=DMARC1; p=none; rua=mailto:dmarc@yourdomain`
-7. Check all three pass (MXToolbox or similar).
-8. **Warm up for 3 to 4 weeks:** start with 5 real emails a day (people who will reply), build to 20 to 30. A warm-up tool can help but real conversations count most.
-9. **Seed test:** send your template to a Gmail and an Outlook address you control, plus a tester like mail-tester.com. It must land in the main inbox.
+1. **One source of truth.** Merge or close the three open branches so `main` holds one OUTREACH-BRIEF, one CLAUDE.md, one `known_domains.txt` and one do-not-contact list. Never run two outreach sessions at once.
+2. **Retire extra sending accounts** (qzilabs4u, qziwebdevelopers, alibilaldua). Keep the current Gmail only for client threads.
+3. **Buy a domain** for the site and client email (e.g. qzilabs.com if free). For cold email, use a second similar domain that forwards to the site, to protect the main one. You choose the names.
+4. **Mailbox on that domain** (Google Workspace or Zoho) in your real name.
+5. **SPF** record from your mail provider.
+6. **DKIM** on (2048-bit).
+7. **DMARC:** `v=DMARC1; p=none; rua=mailto:dmarc@yourdomain`
+8. **Warm up 3 to 4 weeks:** start at 5 real emails a day, build to 20 to 30.
+9. **Seed test:** send to a Gmail and an Outlook address you control, plus mail-tester.com. It must land in the main inbox.
 
 ### 14.2 Daily sending rules
 
-- **20 to 30 new emails a day per inbox, maximum.** Weekdays. In the recipient's morning.
-- **Plain text.** One link at most. No attachments, images, tracking pixels or link shorteners.
-- **Verify every address** with a verifier (NeverBounce, ZeroBounce, MillionVerifier), even when published. Keep bounces under 2%.
-- **One identity forever:** your real name, your real city, one signature.
-- **Suppression list** shared across every inbox: everyone who declined, unsubscribed or bounced, from all past accounts. Build it from the CSVs and Gmail before the first send.
-- **Respect the past:** don't contact anyone emailed in the last 90 days. For the ~1,300 already contacted: after 90 days, only Tier A fits, one email plus one follow-up, with a genuinely new reason. Never anyone who declined.
+- **20 to 30 new emails a day per inbox, maximum.** Follow-ups count toward the cap. Never 137 in a day.
+- Plain text, one link, no attachments, images, pixels or link shorteners.
+- Verify every address with a verifier (NeverBounce, ZeroBounce, MillionVerifier). Keep bounces under 2%.
+- One identity forever: real name, real city, one signature, real postal address.
+- **Opt-out line in every cold email and follow-up.**
+- One shared suppression list: every decline, stop, unsubscribe and bounce, from every account and branch.
+- Nobody emailed in the last 90 days. Never anyone who declined.
 
-### 14.3 What Gmail, Yahoo and Microsoft expect (current rules)
+### 14.3 What Gmail, Yahoo and Microsoft expect
 
-- **All senders to Gmail:** SPF or DKIM; valid DNS; TLS.
-- **Bulk senders (5,000+ a day to Gmail):** SPF, DKIM and DMARC, one-click unsubscribe, honour within 2 days. You will never be a bulk sender at 30 a day, but meeting the full standard costs nothing.
-- **Spam complaints:** Google asks for under 0.1% and never 0.3% or higher. For you, that means a handful of spam presses in a month is already a problem.
-- **Microsoft (Outlook.com):** similar authentication rules for high-volume senders, enforced since May 2025.
-- **Know the difference:** accepted is not delivered, delivered is not inbox, opened is unreliable. **Replies are the only number that matters.**
+- **All senders to Gmail:** SPF or DKIM, valid DNS, TLS.
+- **Bulk senders (5,000+ a day):** SPF, DKIM and DMARC, one-click unsubscribe honoured within 2 days. You'll never reach that volume, but meeting the standard costs nothing.
+- **Spam complaints:** Google asks for under 0.1%, never 0.3% or more. At your volume, a handful of spam presses a month is already a problem. That is the strongest practical reason to bring back the opt-out line.
+- **Microsoft (Outlook.com):** similar rules for high-volume senders since May 2025.
+- **Only replies matter.** Accepted is not delivered, delivered is not inbox, and opens are unreliable.
 
 ### 14.4 Legal rules by market (practical summary, not legal advice)
 
-| Market | Cold email to a business? | What you must do | Main source |
+| Market | Cold email to a business? | You must | Source |
 |---|---|---|---|
-| **United States** | Allowed with an opt-out (CAN-SPAM) | Real From name; honest subject; say it's an ad; valid postal address; working opt-out honoured within 10 business days. Fines up to $53,088 per email | FTC |
-| **Canada** | Only with implied consent: they published the address themselves, no "no unsolicited messages" note, and the email is relevant to their role | Your name, mailing address, unsubscribe working for 60 days. Keep proof of where you found the address (URL + date) | CRTC |
-| **United Kingdom** | Allowed to limited companies and LLPs with identity and opt-out. **Not** to sole traders or partnerships without consent | Check Companies House: is it "Ltd"? Many small perfumers are sole traders | ICO / PECR |
-| **Germany, Austria** | Generally needs prior consent, even B2B. **Don't cold email** | Use other channels or skip | UWG s.7 |
-| **Italy** | Treat as consent required. **Don't cold email** (verify with a local source if you want to) | Skip | Italian privacy authority practice |
-| **France and other EU** | Often allowed B2B if relevant to their job, with opt-out; GDPR applies | Keep it relevant, honour opt-outs, keep records | National rules vary |
-| **Australia** | Only inferred consent: address conspicuously published, relevant to their role, no "no spam" statement | Identify yourself; unsubscribe honoured within 5 business days | Spam Act / ACMA |
-| **UAE, Saudi Arabia** | Rules on unsolicited electronic messages exist; check locally | Keep it B2B, relevant, low volume, opt-out | Not verified |
-| **Pakistan (WhatsApp)** | WhatsApp expects opt-in for business messages | Message only numbers published for business enquiries, one by one, never bulk or broadcast | WhatsApp Business policy |
+| **United States** | Allowed with an opt-out (CAN-SPAM) | Honest From and subject; say it's an ad; valid postal address; working opt-out honoured within 10 business days. Fines up to $53,088 per email | FTC |
+| **Canada** | Only with implied consent: they published the address, there's no "no unsolicited messages" note, and it's relevant to their role | Name, mailing address, unsubscribe working for 60 days; keep proof of where you found the address | CRTC |
+| **United Kingdom** | Allowed to limited companies and LLPs with identity and opt-out. **Not** to sole traders or partnerships without consent | Check Companies House for "Ltd" | ICO / PECR |
+| **Germany, Austria** | Generally needs prior consent, even B2B. **Don't** | Other channels or skip | UWG s.7 |
+| **Italy** | Treat as consent required. **Don't** (check a local source if needed) | Skip | Italian privacy authority practice |
+| **France, other EU** | Often allowed B2B if relevant to the job, with opt-out; GDPR applies | Relevance, opt-out, records | National rules vary |
+| **Australia** | Inferred consent only: address conspicuously published, relevant to their role, no "no spam" note | Identify yourself; unsubscribe honoured within 5 business days | Spam Act / ACMA |
+| **UAE, Saudi Arabia, Africa** | Local rules on unsolicited messages exist | B2B, relevant, low volume, opt-out; check locally | Not verified |
+| **WhatsApp (any country)** | WhatsApp expects opt-in for business messages | Only numbers published for business enquiries; one-to-one; never bulk or scraped | WhatsApp Business policy |
 
-**Your files already record the source of each email address (`email_source`).** Keep doing this; in Canada it is your proof of consent.
+Your files already record where each address came from (`email_source`). Keep doing this; in Canada it is your proof.
+
+### 14.5 Current rules that this report recommends changing
+
+These are in `CLAUDE.md` and `OUTREACH-BRIEF.md` on the newest branch. They are your decisions; here is the case for each change.
+
+| Current rule | Recommended | Why |
+|---|---|---|
+| No opt-out line in any email (26 Oct) | Bring it back, short and polite | Law in the US, Canada, UK and Australia; fewer spam presses |
+| About 50 sends a day from shared Gmail; follow-up bursts | 20 to 30 a day per inbox on your own domain | Deliverability |
+| No concept or mood line in any email (28 Nov) | 50/50 test: one mood line vs none | Your warmest reply came with one |
+| Quote each brand's Instagram numbers (21 Oct) | Never | Your own data: silence |
+| "Original and trending music" | "Original music in a current style", licensed for commercial use | Copyright |
+| Free first ad for every yes | Free demo after a fit and budget check, with a stats exchange and a cap | Turns yeses into revenue |
+| "From $30" / "from $20" / several cards | The frozen November card; max 3 numbers per message | Trust |
+| Meta ads line in emails | Remove until you have a client result | Focus; not yet proven |
+| 2 to 4 links (Instagram, Drive, Fiverr, WhatsApp) | One link to your own page | Deliverability and trust |
+| WhatsApp numbers scraped from websites | Published business numbers only, one-to-one | WhatsApp policy, account safety |
+| New categories every few days | Fragrance and grooming core; one adjacent test at most | Your own data and proof |
 
 ---
 
@@ -722,21 +757,21 @@ ffmpeg -i "Portfolio Video-2.mp4" -vf "scale=1080:-2" -c:v libx264 -preset slow 
 
 | Metric | Target (hypothesis) | If missed, look at |
 |---|---|---|
-| Bounce rate | Under 2% | List quality, verification |
-| Spam complaints / "angry no" | Close to zero | Targeting, frequency, tone |
-| Reply rate (any) | 3 to 5% | Placement first (seed test), then targeting, then copy |
-| Positive reply rate | 1 to 2% | Offer, concept quality, segment |
-| Test-to-pilot | 30%+ | Test quality, price, speed, trust |
-| Pilot-to-monthly | 30%+ | Delivery quality, the monthly proposal |
-| Revenue per month | See 6.5 | Everything above |
+| Bounce rate | Under 2% | Verification |
+| "No" / stop replies | Low and polite | Targeting |
+| Positive replies (yes to the demo) | 3 to 6% | Placement (seed test), hook quality, segment |
+| Yes to budget question | 50%+ | Fit check |
+| Free film to paid | 25%+ | Film quality, offer on delivery, price |
+| Paid to monthly | 30%+ | Delivery, monthly proposal |
+| Monthly revenue | See 6.3 | Everything above |
 
-**Ignore open rates.** Apple Mail and others pre-load images, so opens are inflated and meaningless.
+Ignore open rates. Apple Mail and others pre-load images, so opens are inflated and meaningless.
 
-### 15.2 Why most A/B tests at your volume are noise
+### 15.2 Why your past A/B tests could not give answers
 
 Sends needed **per version** to reliably see a difference (95% confidence, 80% power):
 
-| Version A reply rate | Version B reply rate | Sends needed per version |
+| Version A rate | Version B rate | Sends needed per version |
 |---|---|---|
 | 2% | 3% | ~3,800 |
 | 2% | 4% | ~1,140 |
@@ -744,115 +779,102 @@ Sends needed **per version** to reliably see a difference (95% confidence, 80% p
 | 2% | 6% | ~375 |
 | 3% | 9% | ~245 |
 
-At 500 sends a month, **only big differences (about 3x) can be seen within a month or two.** So:
-- Test big things (who you target, what you offer), not small things (subject wording).
-- One variable at a time. Randomly split prospects within the same week and segment.
-- Don't call a winner before ~300 sends per version, and only if one version has at least 2.5 to 3 times the replies. Example: 6 replies vs 18 replies out of 300 each is a real difference; 6 vs 12 out of 200 each is not.
-- Read every reply and tag the reason. At your volume, what people say teaches you more than the percentages.
+Your tests: 4 prices at ~49 each (11 Sep), 7 vs 6 (26 Oct), 18 vs 18 KISS vs IDEA (14 Nov). All were far too small, as your own logs admit ("too few to call"). So:
+- Test big things (segment, offer, the budget question), not small wording.
+- One variable at a time, split randomly within the same week and segment.
+- Don't call a winner before ~300 sends per version, and only with about 3 times the positive replies. Example: 6 vs 18 positive replies out of 300 each is a real difference; 6 vs 12 out of 200 is not.
+- At your volume, **reading and tagging every reply teaches more than percentages.** Your 30 Nov analysis proves this.
 
 ### 15.3 Test roadmap (one test per 4-week cycle)
 
-1. **Segment:** Gulf houses vs Western indie brands (same email structure).
-2. **Link in email 1:** one link vs no link ("Want me to send a 20-second example?").
-3. **AI disclosure:** stated in email 1 vs left out until asked.
-4. **Concept line:** with vs without the one-line film idea.
-5. **Price in email 3:** shown vs not shown.
-6. Subject lines last (lowest leverage).
+1. **Mood line vs none** (settles the 28 Nov rule with data).
+2. **Segment:** Gulf houses vs Western indie brands.
+3. **Free film size:** 15 seconds vs a 5 to 10 second snippet (watch free-to-paid, not just replies).
+4. **Link in email 1:** one link vs none ("Shall I send a recent example?").
+5. Subject lines last (lowest leverage).
 
-**Subject lines to test** (all honest, none misleading):
+**Subject lines to test (all honest):**
 
 | Type | Example | Notes |
 |---|---|---|
-| Personal, natural | {Product} film idea | Default |
-| Creative opportunity | a scene for {Product} | Softer |
-| Business-specific | {Product} for Ramadan ads | Gulf, Dec to Jan only |
-| Direct | video versions of your {Product} ads | For brands running ads |
-| Avoid | anything with $, "free", "AI", ALL CAPS, emoji, fake "Re:", "on film" | "{product}, on film" was used on hundreds of past emails; don't reuse for re-contacts |
+| Personal | a film for {Product} | Default |
+| Event | {Product}, congratulations | When the event is strong |
+| Occasion | {Product} for Ramadan | Gulf, December to January |
+| Direct | video versions of your {Product} ads | Brands running ads |
+| Avoid | $, "free" in the subject, ALL CAPS, emoji, fake "Re:", "{product}, on film" | "on film" was used on hundreds of past emails; don't reuse it for re-contacts |
 
 ### 15.4 Weekly review (30 minutes, same day each week)
 
-1. Sent, bounced, replied, positive, tests sent, pilots sold.
+1. Sent, bounced, positive replies, budget answers, free films made, paid orders, monthly clients.
 2. Read every reply again, including the "no"s. Tag the reason.
-3. Check the rule card: was any rule broken this week? Why?
+3. Check the rule card: was any rule broken? Why?
 4. Change **one** thing for next week, or nothing.
 
 ---
 
 ## 16. Final execution blueprint
 
-### 16.1 Next 8 weeks
+### 16.1 This week (1 to 7 Dec): close the pipeline before new outreach
 
-**Week 1 (1 to 7 Dec): stop and fix. No cold emails.**
-- Decide and write down: your real name in signatures, your city, your postal address. One version.
-- Answer the integrity questions in 2.4 (Ted Davis, Maison Yusif, Erba Pura, music rights).
-- Buy the domain(s), set up the mailbox, SPF, DKIM, DMARC. Start warm-up.
-- Build the one-page site with Café Kiss and the "photos in, film out" proof.
-- Set up Payoneer / Wise / PayPal invoicing.
-- Ask Kierin NYC and Lord of the Beards for permission to name them and for a one-line quote.
-- Build the suppression list from all past CSVs and inboxes.
-- **Send the warm re-open emails** (section 10, bonus) to everyone who replied with interest before. This is the highest-value action this week.
-- Update the Fiverr gig to match the price book (6.4).
+1. **Scent of Africa:** if the Anancy demo hasn't been delivered, deliver it this week or send an honest new date. Then make one clear choice from the plans. This is your biggest open deal.
+2. **Universal Soul (Sara):** confirm the draft reply was sent (the thread was found in Trash); make the free STILL film after a budget answer.
+3. **Spiritum Paris:** chase the assets once; give a delivery date.
+4. **Puzzle Parfum** ("genuinely loved it"): send one specific paid proposal (e.g. 3 launch films at $299 each, or Presence at $990) with a start date. Ask permission to show the film.
+5. **ONE Fragrance House:** one message with the current card ("our card was updated in November") and one specific offer. Then stop.
+6. **Henson Shaving:** send or delete the draft to Ashly.
+7. **Kierin NYC, Lord of the Beards, Maison Yusif:** offer February films; ask for one-line testimonials and permission to name them on your site.
+8. **Bring back the opt-out line. Freeze the price card. Fix the Fiverr gig.**
+9. **Merge the branches** into one source of truth (14.1, step 1).
+10. Start the domain, mailbox, SPF, DKIM, DMARC and warm-up. Build the one-page site.
 
-**Week 2 (8 to 14 Dec): build the list, keep warming.**
-- Build 150 Tier A/B prospects: about 75 Gulf houses and 75 Western indie brands running Meta ads. Exclude everyone in the suppression list and everyone emailed in the last 90 days.
-- Write the concept line for each (this is the real work).
-- Optional, Gulf only: if a seed test shows alisajidd565 still lands in the inbox, send up to 10 highly personalized Gulf emails a day from it, with one link to your new site. If it lands in spam, wait for the new domain.
+### 16.2 Weeks 2 to 8
 
-**Weeks 3 to 4 (15 to 31 Dec): Gulf focus, agency list.**
-- New domain at 10 to 15 a day: Gulf houses first (Ramadan timing).
-- Build a list of 50 agencies and media buyers for the partner test.
-- Western brands are slow over the holidays; don't waste good prospects in the last week of December.
+| Week | Focus |
+|---|---|
+| 2 (8 to 14 Dec) | Warm-up continues. Build 150 Tier A/B leads: ~75 Gulf houses, ~75 Western fragrance brands with a recent event and budget signal. Seed-test the current Gmail; if it lands in the inbox, send at most 15 a day of Gulf emails from it with one link to the new site |
+| 3 to 4 (15 to 31 Dec) | New domain at 10 to 15 a day, Gulf first (Ramadan). Build 50 agency leads. Western brands are slow over the holidays |
+| 5 to 8 (January) | 20 to 30 a day. Test 1 (mood line). Every yes gets the budget question; every free film is delivered with a paid offer. Review the late-November non-fragrance batches and decide on one adjacent category, or none |
 
-**Weeks 5 to 8 (January): full system.**
-- 20 to 30 new emails a day, plus follow-ups on schedule.
-- Test 1: Gulf vs Western.
-- Every positive reply gets a 5-second test within 48 hours.
-- Every pilot ends with a monthly proposal and a testimonial request.
-
-### 16.2 Daily routine (about 3 hours)
+### 16.3 Daily routine (about 3 hours for Ali; demo work by the team)
 
 | Block | Time | What |
 |---|---|---|
-| 1 | 30 min | Reply to every message from yesterday. Replies before everything |
-| 2 | 60 min | Research 10 to 15 prospects (6 minutes each), write concept lines |
-| 3 | 45 min | Send new emails and due follow-ups |
-| 4 | 30 min | Make tests for people who said yes (rationed: max 2 a day) |
+| 1 | 30 min | Reply to every message (drafts reviewed and sent by Ali) |
+| 2 | 60 min | Research 10 to 15 prospects (6 minutes each) |
+| 3 | 45 min | Send new emails and due follow-ups (within the daily cap) |
+| 4 | 30 min | Check free films in production against the cap and deadlines |
 | 5 | 15 min | Update the tracker |
 
-### 16.3 From reply to paying client
+### 16.4 From reply to paying client
 
 1. Reply within 4 working hours.
-2. 5-second bottle test within 48 hours.
-3. Offer the pilot: one paragraph, one price, one payment link.
-4. 50% deposit, then deliver in 5 working days. Deliver when you said you would.
-5. On delivery: ask for a one-line testimonial and permission to show it.
-6. Propose the monthly plan with 4 concept ideas for their next month.
+2. Ask the budget question in the same reply.
+3. Make the free film within the promised days (max 4 in production at once).
+4. Deliver on the day promised, with one specific paid offer and a date.
+5. On a yes: 50% deposit, deliver, ask for a testimonial and the 7-day numbers.
+6. Propose the monthly plan with 4 film ideas for their next month.
 
-### 16.4 Goals for 90 days (targets, not promises)
+### 16.5 Goals for 90 days (targets, not promises)
 
-- One sending identity, zero rule breaks.
-- 3 written testimonials, 1 named case study.
-- 6 to 9 paid pilots.
-- 2 to 3 monthly clients.
-- A decision on the agency track based on 50 contacts.
+- One source of truth, one sending identity, zero rule breaks.
+- Opt-out and postal address in 100% of cold emails.
+- 3 written testimonials and 1 case study with real 7-day numbers.
+- 25%+ of free films converted to paid.
+- 3 to 4 monthly clients.
+- A data-based answer on the mood line and on one adjacent category.
 
-### 16.5 Hard rules (also in `QZI-OPERATING-RULES.md`)
+### 16.6 Hard rules (also in `QZI-OPERATING-RULES.md`)
 
-1. One name, one city, one domain, one inbox for cold email.
-2. Max 30 new cold emails a day. No exceptions.
-3. One link per email, on your own domain. No Drive, no Fiverr, no attachments.
-4. One price book. Never lower the number; change the scope.
-5. Only the segments in section 5. No candles, no giant houses, no Germany or Italy by email.
-6. Never name a client or use a brand's product without written permission.
-7. Every email has a real line 1, a concept line, your real postal address and an opt-out.
-8. Reply within 4 working hours. Deliver on the day you promised.
-9. Rules change only at the weekly review, one at a time.
-10. No new strategy documents for 60 days. Execute this one and measure it.
-
-### 16.6 Files to update after this report
-
-- `OUTREACH-BRIEF.md` now contradicts this report (it says hide AI, never show price, use raw Drive links and a Fiverr line). Replace it with a short brief that points to this report and the rule card.
-- `QZI-tracker-v3.csv` replaces `QZI-tracker-v2.csv`.
+1. One name, one city, one postal address, one domain, one inbox for cold email.
+2. Max 30 cold emails a day per inbox, follow-ups included.
+3. One link per email, to our own page. No Drive, Instagram, Fiverr or WhatsApp links in cold emails.
+4. Every cold email: their recent event, first name, AI stated plainly, real address, opt-out.
+5. One frozen price card. Max 3 numbers per message. Never lower a number; change the scope.
+6. Free films only after a fit and budget check, max 4 in production, always delivered with a paid offer.
+7. Only the segments in section 5. No new categories without the weekly review.
+8. Never name a client, show a brand's product publicly, or promise results without written permission or proof.
+9. Reply within 4 working hours. Deliver on the day promised.
+10. Rules change only at the weekly review, one at a time. No new strategy documents until 1 Feb 2027.
 
 ---
 
@@ -903,4 +925,4 @@ Calendar
 - [Gulf News: Ramadan 2027 expected dates](https://gulfnews.com/uae/ramadan/when-is-ramadan-2027-the-expected-date-moon-sighting-and-eid-explained-1.500630523)
 - [Khaleej Times: Ramadan and Eid 2027 likely dates](https://www.khaleejtimes.com/uae/ramadan-eid-al-fitr-eid-al-adha-2027-likely-dates)
 
-**Research caveats:** most benchmark and pricing figures come from vendors analysing their own customers. Use them as rough ranges. Legal summaries are practical guidance, not legal advice; check the primary sources above for any market you plan to email at scale.
+**Research caveats:** most benchmark and pricing figures come from vendors analysing their own customers; use them as rough ranges. The legal table is practical guidance, not legal advice; check the primary sources for any market you email at scale.
