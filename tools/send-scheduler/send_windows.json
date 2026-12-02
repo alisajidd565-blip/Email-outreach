@@ -1,0 +1,923 @@
+{
+  "_about": "QZI Labs send windows. Times are the RECIPIENT'S local time (24h). Edit this file, not the code. Evidence and confidence for every window are in QZI-TIMING-2026-12-global-send-schedule.md. Rule changes only at the weekly review.",
+  "sender_tz": "Asia/Karachi",
+  "daily_cap_per_inbox": 30,
+  "gap_minutes": [
+    4,
+    11
+  ],
+  "followup_business_days": {
+    "E2": 4,
+    "E3": 11,
+    "E4": 20
+  },
+  "followup_steps_by_tier": {
+    "A": [
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "B": [
+      "E2"
+    ]
+  },
+  "step_window": {
+    "E1": "primary",
+    "E2": "secondary",
+    "E3": "primary",
+    "E4": "secondary"
+  },
+  "role_windows": {
+    "founder": {
+      "primary": [
+        "07:00",
+        "08:30"
+      ],
+      "secondary": [
+        "12:30",
+        "13:30"
+      ]
+    },
+    "manager": {
+      "primary": [
+        "08:30",
+        "10:00"
+      ],
+      "secondary": [
+        "13:30",
+        "14:30"
+      ]
+    },
+    "agency": {
+      "primary": [
+        "08:00",
+        "09:30"
+      ],
+      "secondary": [
+        "13:00",
+        "14:00"
+      ]
+    }
+  },
+  "role_keywords": {
+    "agency": [
+      "agency",
+      "media buyer",
+      "performance",
+      "growth partner"
+    ],
+    "manager": [
+      "marketing",
+      "brand manager",
+      "brand director",
+      "head of",
+      "director",
+      "manager",
+      "ecommerce",
+      "e-commerce",
+      "social"
+    ],
+    "founder": [
+      "founder",
+      "owner",
+      "ceo",
+      "perfumer",
+      "creator",
+      "co-founder"
+    ]
+  },
+  "countries": {
+    "US": {
+      "name": "United States",
+      "tier": 1,
+      "tz": "America/New_York",
+      "unknown_region_tz": "America/Denver",
+      "workdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "holidays": [
+        "US"
+      ],
+      "blackouts": [
+        "west_holidays"
+      ],
+      "friday_cutoff": "12:00",
+      "law": "CAN-SPAM: real sender, honest subject, postal address, working opt-out."
+    },
+    "CA": {
+      "name": "Canada",
+      "tier": 2,
+      "tz": "America/Toronto",
+      "unknown_region_tz": "America/Edmonton",
+      "workdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "holidays": [
+        "CA"
+      ],
+      "blackouts": [
+        "west_holidays"
+      ],
+      "friday_cutoff": "12:00",
+      "law": "CASL: only if the address was published by them, no 'no solicitation' note, relevant to their role. Keep the source URL."
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "tier": 1,
+      "tz": "Europe/London",
+      "workdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "holidays": [
+        "GB:ENG"
+      ],
+      "blackouts": [
+        "west_holidays"
+      ],
+      "friday_cutoff": "12:00",
+      "law": "PECR: limited companies and LLPs only; not sole traders or partnerships without consent."
+    },
+    "FR": {
+      "name": "France",
+      "tier": 2,
+      "tz": "Europe/Paris",
+      "workdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "holidays": [
+        "FR"
+      ],
+      "blackouts": [
+        "west_holidays"
+      ],
+      "friday_cutoff": "12:00",
+      "role_windows": {
+        "founder": {
+          "primary": [
+            "07:30",
+            "09:00"
+          ],
+          "secondary": [
+            "14:00",
+            "15:00"
+          ]
+        },
+        "manager": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "14:00",
+            "15:00"
+          ]
+        },
+        "agency": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "14:00",
+            "15:00"
+          ]
+        }
+      },
+      "law": "B2B allowed if relevant to their job, with opt-out (CNIL). Write in French if possible."
+    },
+    "AE": {
+      "name": "United Arab Emirates",
+      "tier": 1,
+      "tz": "Asia/Dubai",
+      "workdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "holidays": [
+        "AE"
+      ],
+      "blackouts": [
+        "gulf_ramadan_end"
+      ],
+      "role_windows": {
+        "founder": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "manager": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "agency": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        }
+      },
+      "friday_cutoff": "11:30",
+      "gulf": true,
+      "law": "Keep it B2B, relevant, low volume, with opt-out. Check local rules before scaling."
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "tier": 1,
+      "tz": "Asia/Riyadh",
+      "workdays": [
+        6,
+        0,
+        1,
+        2,
+        3
+      ],
+      "holidays": [
+        "SA"
+      ],
+      "blackouts": [
+        "gulf_ramadan_end"
+      ],
+      "role_windows": {
+        "founder": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "manager": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "agency": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        }
+      },
+      "gulf": true,
+      "law": "Keep it B2B, relevant, low volume, with opt-out. Check local rules before scaling."
+    },
+    "KW": {
+      "name": "Kuwait",
+      "tier": 2,
+      "tz": "Asia/Kuwait",
+      "workdays": [
+        6,
+        0,
+        1,
+        2,
+        3
+      ],
+      "holidays": [
+        "KW"
+      ],
+      "blackouts": [
+        "gulf_ramadan_end"
+      ],
+      "role_windows": {
+        "founder": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "manager": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "agency": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        }
+      },
+      "gulf": true,
+      "law": "Keep it B2B, relevant, low volume, with opt-out."
+    },
+    "QA": {
+      "name": "Qatar",
+      "tier": 2,
+      "tz": "Asia/Qatar",
+      "workdays": [
+        6,
+        0,
+        1,
+        2,
+        3
+      ],
+      "holidays": [
+        "QA"
+      ],
+      "blackouts": [
+        "gulf_ramadan_end"
+      ],
+      "role_windows": {
+        "founder": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "manager": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "agency": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        }
+      },
+      "gulf": true,
+      "law": "Keep it B2B, relevant, low volume, with opt-out."
+    },
+    "BH": {
+      "name": "Bahrain",
+      "tier": 3,
+      "tz": "Asia/Bahrain",
+      "workdays": [
+        6,
+        0,
+        1,
+        2,
+        3
+      ],
+      "holidays": [
+        "BH"
+      ],
+      "blackouts": [
+        "gulf_ramadan_end"
+      ],
+      "role_windows": {
+        "founder": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "manager": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "agency": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        }
+      },
+      "gulf": true,
+      "law": "Keep it B2B, relevant, low volume, with opt-out."
+    },
+    "OM": {
+      "name": "Oman",
+      "tier": 3,
+      "tz": "Asia/Muscat",
+      "workdays": [
+        6,
+        0,
+        1,
+        2,
+        3
+      ],
+      "holidays": [
+        "OM"
+      ],
+      "blackouts": [
+        "gulf_ramadan_end"
+      ],
+      "role_windows": {
+        "founder": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "manager": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "agency": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        }
+      },
+      "gulf": true,
+      "law": "Keep it B2B, relevant, low volume, with opt-out."
+    },
+    "AU": {
+      "name": "Australia",
+      "tier": 2,
+      "tz": "Australia/Sydney",
+      "unknown_region_tz": "Australia/Sydney",
+      "workdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "holidays": [
+        "AU:NSW"
+      ],
+      "blackouts": [
+        "west_holidays"
+      ],
+      "friday_cutoff": "12:00",
+      "law": "Spam Act: inferred consent only if the work address is conspicuously published and relevant; unsubscribe within 5 business days."
+    },
+    "TR": {
+      "name": "Turkey",
+      "tier": 2,
+      "tz": "Europe/Istanbul",
+      "workdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "holidays": [
+        "TR"
+      ],
+      "blackouts": [],
+      "friday_cutoff": "12:00",
+      "role_windows": {
+        "founder": {
+          "primary": [
+            "08:00",
+            "09:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "manager": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        },
+        "agency": {
+          "primary": [
+            "09:00",
+            "10:30"
+          ],
+          "secondary": [
+            "13:30",
+            "14:30"
+          ]
+        }
+      },
+      "law": "Messages to merchants (tacir/esnaf) generally need no prior consent but must offer opt-out; verify before scaling."
+    },
+    "GH": {
+      "name": "Ghana",
+      "tier": 3,
+      "tz": "Africa/Accra",
+      "workdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "holidays": [
+        "GH"
+      ],
+      "blackouts": [
+        "west_holidays"
+      ],
+      "friday_cutoff": "12:00",
+      "role_windows": {
+        "founder": {
+          "primary": [
+            "07:30",
+            "09:00"
+          ],
+          "secondary": [
+            "13:00",
+            "14:00"
+          ]
+        },
+        "manager": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "13:00",
+            "14:00"
+          ]
+        },
+        "agency": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "13:00",
+            "14:00"
+          ]
+        }
+      },
+      "law": "Keep it B2B, relevant, with opt-out. WhatsApp is common; use only published business numbers."
+    },
+    "NG": {
+      "name": "Nigeria",
+      "tier": 3,
+      "tz": "Africa/Lagos",
+      "workdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "holidays": [
+        "NG"
+      ],
+      "blackouts": [
+        "west_holidays"
+      ],
+      "friday_cutoff": "12:00",
+      "role_windows": {
+        "founder": {
+          "primary": [
+            "07:30",
+            "09:00"
+          ],
+          "secondary": [
+            "13:00",
+            "14:00"
+          ]
+        },
+        "manager": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "13:00",
+            "14:00"
+          ]
+        },
+        "agency": {
+          "primary": [
+            "08:30",
+            "10:00"
+          ],
+          "secondary": [
+            "13:00",
+            "14:00"
+          ]
+        }
+      },
+      "law": "Keep it B2B, relevant, with opt-out (NDPA applies to personal data)."
+    }
+  },
+  "do_not_cold_email": {
+    "DE": "Germany: UWG s.7 generally needs prior consent, even B2B.",
+    "AT": "Austria: prior consent generally needed for email advertising.",
+    "IT": "Italy: treat as consent required.",
+    "ES": "Spain: LSSI restricts unsolicited commercial email; check before any send."
+  },
+  "gulf_ramadan": {
+    "_note": "Estimated dates. Confirm with the moon-sighting announcement and update.",
+    "from": "2027-02-08",
+    "to": "2027-03-08",
+    "role_windows": {
+      "founder": {
+        "primary": [
+          "10:00",
+          "11:30"
+        ],
+        "secondary": [
+          "13:00",
+          "14:00"
+        ]
+      },
+      "manager": {
+        "primary": [
+          "10:00",
+          "11:30"
+        ],
+        "secondary": [
+          "13:00",
+          "14:00"
+        ]
+      },
+      "agency": {
+        "primary": [
+          "10:00",
+          "11:30"
+        ],
+        "secondary": [
+          "13:00",
+          "14:00"
+        ]
+      }
+    }
+  },
+  "blackout_sets": {
+    "west_holidays": [
+      {
+        "from": "2026-12-21",
+        "to": "2027-01-04",
+        "why": "Christmas and New Year: offices closed, inboxes full"
+      },
+      {
+        "from": "2027-11-22",
+        "to": "2027-11-26",
+        "why": "US Thanksgiving week and Black Friday"
+      },
+      {
+        "from": "2027-12-20",
+        "to": "2028-01-04",
+        "why": "Christmas and New Year: offices closed, inboxes full"
+      }
+    ],
+    "gulf_ramadan_end": [
+      {
+        "from": "2027-02-27",
+        "to": "2027-03-14",
+        "why": "Last 10 days of Ramadan and Eid al-Fitr (estimated dates)"
+      }
+    ]
+  },
+  "us_states": {
+    "America/Los_Angeles": [
+      "CA",
+      "OR",
+      "WA",
+      "NV"
+    ],
+    "America/Phoenix": [
+      "AZ"
+    ],
+    "America/Denver": [
+      "CO",
+      "UT",
+      "NM",
+      "MT",
+      "ID",
+      "WY"
+    ],
+    "America/Chicago": [
+      "TX",
+      "IL",
+      "MN",
+      "WI",
+      "MO",
+      "LA",
+      "OK",
+      "KS",
+      "NE",
+      "IA",
+      "AL",
+      "MS",
+      "AR",
+      "SD",
+      "ND",
+      "TN"
+    ],
+    "Pacific/Honolulu": [
+      "HI"
+    ],
+    "America/Anchorage": [
+      "AK"
+    ]
+  },
+  "ca_provinces": {
+    "America/Vancouver": [
+      "BC"
+    ],
+    "America/Edmonton": [
+      "AB"
+    ],
+    "America/Regina": [
+      "SK"
+    ],
+    "America/Winnipeg": [
+      "MB"
+    ],
+    "America/Toronto": [
+      "ON",
+      "QC"
+    ],
+    "America/Halifax": [
+      "NS",
+      "NB",
+      "PE"
+    ],
+    "America/St_Johns": [
+      "NL"
+    ]
+  },
+  "au_states": {
+    "Australia/Sydney": [
+      "NSW",
+      "ACT"
+    ],
+    "Australia/Melbourne": [
+      "VIC"
+    ],
+    "Australia/Brisbane": [
+      "QLD"
+    ],
+    "Australia/Adelaide": [
+      "SA"
+    ],
+    "Australia/Perth": [
+      "WA"
+    ],
+    "Australia/Hobart": [
+      "TAS"
+    ],
+    "Australia/Darwin": [
+      "NT"
+    ]
+  },
+  "cities": {
+    "new york": "America/New_York",
+    "brooklyn": "America/New_York",
+    "miami": "America/New_York",
+    "boston": "America/New_York",
+    "atlanta": "America/New_York",
+    "philadelphia": "America/New_York",
+    "washington": "America/New_York",
+    "chicago": "America/Chicago",
+    "houston": "America/Chicago",
+    "dallas": "America/Chicago",
+    "austin": "America/Chicago",
+    "nashville": "America/Chicago",
+    "new orleans": "America/Chicago",
+    "denver": "America/Denver",
+    "salt lake city": "America/Denver",
+    "phoenix": "America/Phoenix",
+    "los angeles": "America/Los_Angeles",
+    "san francisco": "America/Los_Angeles",
+    "seattle": "America/Los_Angeles",
+    "portland": "America/Los_Angeles",
+    "san diego": "America/Los_Angeles",
+    "las vegas": "America/Los_Angeles",
+    "toronto": "America/Toronto",
+    "montreal": "America/Toronto",
+    "vancouver": "America/Vancouver",
+    "calgary": "America/Edmonton",
+    "sydney": "Australia/Sydney",
+    "melbourne": "Australia/Melbourne",
+    "brisbane": "Australia/Brisbane",
+    "perth": "Australia/Perth",
+    "adelaide": "Australia/Adelaide",
+    "gold coast": "Australia/Brisbane"
+  },
+  "country_aliases": {
+    "usa": "US",
+    "united states": "US",
+    "uk": "GB",
+    "u.k.": "GB",
+    "united kingdom": "GB",
+    "england": "GB",
+    "scotland": "GB",
+    "uk-sco": "GB",
+    "wales": "GB",
+    "uae": "AE",
+    "united arab emirates": "AE",
+    "dubai": "AE",
+    "abu dhabi": "AE",
+    "ksa": "SA",
+    "saudi arabia": "SA",
+    "saudi": "SA",
+    "kuwait": "KW",
+    "qatar": "QA",
+    "bahrain": "BH",
+    "oman": "OM",
+    "france": "FR",
+    "canada": "CA",
+    "australia": "AU",
+    "turkey": "TR",
+    "turkiye": "TR",
+    "türkiye": "TR",
+    "ghana": "GH",
+    "nigeria": "NG",
+    "germany": "DE",
+    "austria": "AT",
+    "italy": "IT",
+    "spain": "ES"
+  }
+}
